@@ -1,0 +1,248 @@
+{
+  "ok": true,
+  "task_count": 7,
+  "tasks": [
+    {
+      "id": "settings_brightness",
+      "scene": "system_settings",
+      "description": "Launch settings and open display and brightness",
+      "steps": [
+        {
+          "name": "stop_settings",
+          "type": "stop_app",
+          "bundle": "com.ohos.settings",
+          "sleep": 1
+        },
+        {
+          "name": "start_settings",
+          "type": "start_ability",
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility",
+          "sleep": 3
+        },
+        {
+          "name": "open_display_brightness",
+          "type": "click",
+          "x": 349,
+          "y": 588,
+          "sleep": 2
+        },
+        {
+          "name": "back_to_settings",
+          "type": "back",
+          "sleep": 2
+        }
+      ]
+    },
+    {
+      "id": "note_detail",
+      "scene": "notes",
+      "description": "Launch notes, open one note, and go back",
+      "steps": [
+        {
+          "name": "stop_notes",
+          "type": "stop_app",
+          "bundle": "com.ohos.note",
+          "sleep": 1
+        },
+        {
+          "name": "start_notes",
+          "type": "start_ability",
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility",
+          "sleep": 2
+        },
+        {
+          "name": "open_note",
+          "type": "click",
+          "x": 252,
+          "y": 547,
+          "sleep": 1
+        },
+        {
+          "name": "back_to_list",
+          "type": "back",
+          "sleep": 1
+        }
+      ]
+    },
+    {
+      "id": "note_launch",
+      "scene": "notes_launch",
+      "description": "Launch notes and return to the previous page",
+      "steps": [
+        {
+          "name": "stop_notes",
+          "type": "stop_app",
+          "bundle": "com.ohos.note",
+          "sleep": 1
+        },
+        {
+          "name": "start_notes",
+          "type": "start_ability",
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility",
+          "sleep": 2
+        },
+        {
+          "name": "tap_center",
+          "type": "click",
+          "x": 360,
+          "y": 640,
+          "sleep": 1
+        },
+        {
+          "name": "back",
+          "type": "back",
+          "sleep": 1
+        }
+      ]
+    },
+    {
+      "id": "calculator_compute",
+      "scene": "calculator",
+      "description": "Launch calculator and compute 1+2=3",
+      "steps": [
+        {
+          "name": "stop_calculator",
+          "type": "stop_app",
+          "bundle": "ohos.samples.distributedcalc",
+          "sleep": 1
+        },
+        {
+          "name": "start_calculator",
+          "type": "start_ability",
+          "bundle": "ohos.samples.distributedcalc",
+          "ability": "MainAbility",
+          "sleep": 2
+        },
+        {
+          "name": "tap_one",
+          "type": "click",
+          "x": 79,
+          "y": 919,
+          "sleep": 1
+        },
+        {
+          "name": "tap_plus",
+          "type": "click",
+          "x": 498,
+          "y": 1110,
+          "sleep": 1
+        },
+        {
+          "name": "tap_two",
+          "type": "click",
+          "x": 214,
+          "y": 919,
+          "sleep": 1
+        },
+        {
+          "name": "tap_equal",
+          "type": "click",
+          "x": 640,
+          "y": 966,
+          "sleep": 1
+        }
+      ]
+    },
+    {
+      "id": "calculator_launch",
+      "scene": "calculator_launch",
+      "description": "Launch calculator and tap the main keypad area",
+      "steps": [
+        {
+          "name": "stop_calculator",
+          "type": "stop_app",
+          "bundle": "ohos.samples.distributedcalc",
+          "sleep": 1
+        },
+        {
+          "name": "start_calculator",
+          "type": "start_ability",
+          "bundle": "ohos.samples.distributedcalc",
+          "ability": "MainAbility",
+          "sleep": 2
+        },
+        {
+          "name": "tap_one",
+          "type": "click",
+          "x": 79,
+          "y": 919,
+          "sleep": 1
+        },
+        {
+          "name": "back",
+          "type": "back",
+          "sleep": 1
+        }
+      ]
+    },
+    {
+      "id": "clock_launch",
+      "scene": "clock",
+      "description": "Launch clock and interact with the main page",
+      "steps": [
+        {
+          "name": "stop_clock",
+          "type": "stop_app",
+          "bundle": "ohos.samples.etsclock",
+          "sleep": 1
+        },
+        {
+          "name": "start_clock",
+          "type": "start_ability",
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility",
+          "sleep": 2
+        },
+        {
+          "name": "tap_center",
+          "type": "click",
+          "x": 360,
+          "y": 587,
+          "sleep": 1
+        },
+        {
+          "name": "tap_bottom",
+          "type": "click",
+          "x": 372,
+          "y": 901,
+          "sleep": 1
+        }
+      ]
+    },
+    {
+      "id": "csdi_agent_ui",
+      "scene": "csdi_agent",
+      "description": "Launch the owned local agent app, interact with its button area, and return",
+      "steps": [
+        {
+          "name": "stop_csdi_agent",
+          "type": "stop_app",
+          "bundle": "com.example.csdi_hw",
+          "sleep": 1
+        },
+        {
+          "name": "start_csdi_agent",
+          "type": "start_ability",
+          "bundle": "com.example.csdi_hw",
+          "ability": "EntryAbility",
+          "sleep": 2
+        },
+        {
+          "name": "tap_stop_button_area",
+          "type": "click",
+          "x": 456,
+          "y": 543,
+          "sleep": 1
+        },
+        {
+          "name": "back",
+          "type": "back",
+          "sleep": 1
+        }
+      ]
+    }
+  ]
+}

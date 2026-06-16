@@ -1,0 +1,147 @@
+{
+  "title": "CSDI_HW Backend API Spec",
+  "version": "0.1",
+  "route_count": 28,
+  "routes": [
+    {
+      "path": "/healthz",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/action",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/devices",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/reports",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/runs",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/audits",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/orchestrations",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/metrics",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/model/info",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/capabilities",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/prompt_preview",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/infer",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/context/optimize",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/analyze",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/preview",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/preview_sequence",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/preview_batch",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/regression_matrix",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/regression_report",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/run/simulate",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/run/start",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/run/decide",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/run/finish",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/orchestrate/start",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/orchestrate/batch",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/orchestrate/decide",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/orchestrate/finish",
+      "method": "GET/POST",
+      "owned": true
+    },
+    {
+      "path": "/api/v1/agent/orchestrate/enqueue",
+      "method": "GET/POST",
+      "owned": true
+    }
+  ]
+}

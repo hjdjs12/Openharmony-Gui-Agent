@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "catalog_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_task_catalog.md",
+  "preview_lines": [
+    "# Backend Task Catalog",
+    "",
+    "This document lists the owned canonical OpenHarmony task set exposed by the backend task registry.",
+    "",
+    "| Task ID | Scene | Description | Step Count |",
+    "| --- | --- | --- | ---: |",
+    "| settings_brightness | system_settings | Launch settings and open display and brightness | 4 |",
+    "| note_detail | notes | Launch notes, open one note, and go back | 4 |"
+  ]
+}

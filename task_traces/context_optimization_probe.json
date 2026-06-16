@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "context_summary": {
+    "device_id": "context-probe-device",
+    "task": "打开设置并进入显示与亮度",
+    "screenshot_path": "mock://screen.png",
+    "window_summary": "WindowName DisplayId Pid WinId Type Mode | settings0 0 1234 65 1 1 | SystemUi_StatusBar 0 981 6 2108 102 | Focus window: 65 | Node line 1 | Node line 2 | Node line 3 | Node line 4 | Node line 5 | Node line 6 | Node line 7 | Node line 8",
+    "focus_window": "Focus window: 65",
+    "line_count_before": 13,
+    "line_count_after": 12,
+    "compression_ratio": 0.923,
+    "screenshot_attached": true,
+    "extras": {
+      "network": "cloud-assisted",
+      "probe": "context_optimization"
+    }
+  },
+  "adapter": {
+    "adapter": "rule_based",
+    "model": "builtin_rules",
+    "remote": false
+  }
+}

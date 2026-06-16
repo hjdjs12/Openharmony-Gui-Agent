@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "device_id": "matrix-export-device",
+  "task_count": 7,
+  "rows": [
+    {
+      "task_id": "settings_brightness",
+      "scene": "system_settings",
+      "description": "Launch settings and open display and brightness",
+      "predicted_app": "Settings",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    },
+    {
+      "task_id": "note_detail",
+      "scene": "notes",
+      "description": "Launch notes, open one note, and go back",
+      "predicted_app": "Notes",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    },
+    {
+      "task_id": "note_launch",
+      "scene": "notes_launch",
+      "description": "Launch notes and return to the previous page",
+      "predicted_app": "Notes",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    },
+    {
+      "task_id": "calculator_compute",
+      "scene": "calculator",
+      "description": "Launch calculator and compute 1+2=3",
+      "predicted_app": "Calculator",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    },
+    {
+      "task_id": "calculator_launch",
+      "scene": "calculator_launch",
+      "description": "Launch calculator and tap the main keypad area",
+      "predicted_app": "Calculator",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    },
+    {
+      "task_id": "clock_launch",
+      "scene": "clock",
+      "description": "Launch clock and interact with the main page",
+      "predicted_app": "Clock",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    },
+    {
+      "task_id": "csdi_agent_ui",
+      "scene": "csdi_agent",
+      "description": "Launch the owned local agent app, interact with its button area, and return",
+      "predicted_app": "CSDI Agent",
+      "first_action": "start_ability",
+      "decision_count": 2,
+      "preview_finished": false
+    }
+  ]
+}

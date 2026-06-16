@@ -1,0 +1,99 @@
+{
+  "ok": true,
+  "task": "open settings and enter display and brightness",
+  "context_summary": {
+    "device_id": "preview-probe-device",
+    "task": "open settings and enter display and brightness",
+    "screenshot_path": "mock://settings.png",
+    "window_summary": "WindowName DisplayId Pid WinId Type Mode | settings0 0 1234 65 1 1 | Focus window: 65",
+    "focus_window": "Focus window: 65",
+    "line_count_before": 3,
+    "line_count_after": 3,
+    "compression_ratio": 1.0,
+    "screenshot_attached": true,
+    "extras": {
+      "probe": "preview_flow"
+    }
+  },
+  "inference": {
+    "summary": "Rule-based inference selected Settings from task text.",
+    "app_name_hint": "Settings",
+    "confidence": 0.55,
+    "metadata": {
+      "mode": "rule_based"
+    }
+  },
+  "adapter": {
+    "adapter": "rule_based",
+    "model": "builtin_rules",
+    "remote": false
+  },
+  "plan": {
+    "task": "open settings and enter display and brightness",
+    "app_name": "Settings",
+    "steps": [
+      {
+        "step_id": "launch_settings_0",
+        "description": "Launch Settings",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        }
+      },
+      {
+        "step_id": "open_display_1",
+        "description": "Open display and brightness",
+        "action_hint": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to previous page",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Settings from task text.",
+    "inference_confidence": 0.55
+  },
+  "simulated_queue": [
+    {
+      "step_id": "launch_settings_0",
+      "action_type": "start_ability",
+      "params": {
+        "bundle": "com.ohos.settings",
+        "ability": "com.ohos.settings.MainAbility"
+      },
+      "description": "Launch Settings"
+    },
+    {
+      "step_id": "open_display_1",
+      "action_type": "click",
+      "params": {
+        "x": 349,
+        "y": 588
+      },
+      "description": "Open display and brightness"
+    },
+    {
+      "step_id": "return_2",
+      "action_type": "back",
+      "params": {},
+      "description": "Return to previous page"
+    }
+  ],
+  "preview_decision": {
+    "action_type": "start_ability",
+    "params": {
+      "bundle": "com.ohos.settings",
+      "ability": "com.ohos.settings.MainAbility"
+    },
+    "reasoning": "Executing step 1/3: Launch Settings",
+    "terminal": false
+  }
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "strategy": {
+      "planner_mode": "rule_based",
+      "inference_mode": "rule_based",
+      "enable_memory_reuse": true,
+      "enable_context_compression": true,
+      "max_decision_steps": 12
+    },
+    "queue": [
+      {
+        "step_id": "launch_settings_0",
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "description": "Launch Settings"
+      },
+      {
+        "step_id": "open_display_1",
+        "action_type": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        },
+        "description": "Open display and brightness"
+      },
+      {
+        "step_id": "return_2",
+        "action_type": "back",
+        "params": {},
+        "description": "Return to previous page"
+      }
+    ]
+  },
+  {
+    "task": "打开备忘录并查看一条笔记",
+    "app_name": "Notes",
+    "strategy": {
+      "planner_mode": "rule_based",
+      "inference_mode": "rule_based",
+      "enable_memory_reuse": true,
+      "enable_context_compression": true,
+      "max_decision_steps": 12
+    },
+    "queue": [
+      {
+        "step_id": "launch_notes_0",
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility"
+        },
+        "description": "Launch Notes"
+      },
+      {
+        "step_id": "open_note_1",
+        "action_type": "click",
+        "params": {
+          "x": 252,
+          "y": 547
+        },
+        "description": "Open a note detail"
+      },
+      {
+        "step_id": "return_2",
+        "action_type": "back",
+        "params": {},
+        "description": "Return to list"
+      }
+    ]
+  },
+  {
+    "task": "打开计算器并计算 1+2",
+    "app_name": "Calculator",
+    "strategy": {
+      "planner_mode": "rule_based",
+      "inference_mode": "rule_based",
+      "enable_memory_reuse": true,
+      "enable_context_compression": true,
+      "max_decision_steps": 12
+    },
+    "queue": [
+      {
+        "step_id": "launch_calc_0",
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.distributedcalc",
+          "ability": "MainAbility"
+        },
+        "description": "Launch Calculator"
+      },
+      {
+        "step_id": "tap_one_1",
+        "action_type": "click",
+        "params": {
+          "x": 79,
+          "y": 919
+        },
+        "description": "Tap one"
+      },
+      {
+        "step_id": "tap_plus_2",
+        "action_type": "click",
+        "params": {
+          "x": 498,
+          "y": 1110
+        },
+        "description": "Tap plus"
+      },
+      {
+        "step_id": "tap_two_3",
+        "action_type": "click",
+        "params": {
+          "x": 214,
+          "y": 919
+        },
+        "description": "Tap two"
+      },
+      {
+        "step_id": "tap_equal_4",
+        "action_type": "click",
+        "params": {
+          "x": 640,
+          "y": 966
+        },
+        "description": "Tap equal"
+      }
+    ]
+  },
+  {
+    "task": "打开时钟并点击底部区域",
+    "app_name": "Clock",
+    "strategy": {
+      "planner_mode": "rule_based",
+      "inference_mode": "rule_based",
+      "enable_memory_reuse": true,
+      "enable_context_compression": true,
+      "max_decision_steps": 12
+    },
+    "queue": [
+      {
+        "step_id": "launch_clock_0",
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility"
+        },
+        "description": "Launch Clock"
+      },
+      {
+        "step_id": "tap_center_1",
+        "action_type": "click",
+        "params": {
+          "x": 360,
+          "y": 587
+        },
+        "description": "Tap clock center"
+      },
+      {
+        "step_id": "tap_bottom_2",
+        "action_type": "click",
+        "params": {
+          "x": 372,
+          "y": 901
+        },
+        "description": "Tap bottom area"
+      }
+    ]
+  },
+  {
+    "task": "打开 CSDI agent 并点击 stop",
+    "app_name": "CSDI Agent",
+    "strategy": {
+      "planner_mode": "rule_based",
+      "inference_mode": "rule_based",
+      "enable_memory_reuse": true,
+      "enable_context_compression": true,
+      "max_decision_steps": 12
+    },
+    "queue": [
+      {
+        "step_id": "launch_agent_0",
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.example.csdi_hw",
+          "ability": "EntryAbility"
+        },
+        "description": "Launch local agent app"
+      },
+      {
+        "step_id": "tap_stop_1",
+        "action_type": "click",
+        "params": {
+          "x": 456,
+          "y": 543
+        },
+        "description": "Tap stop button area"
+      },
+      {
+        "step_id": "back_2",
+        "action_type": "back",
+        "params": {},
+        "description": "Return from app"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "attempted": true,
+  "endpoint": "https://api.horizon1123.top",
+  "mode": "openai_compatible",
+  "model": "gpt-5.4",
+  "status": "network_blocked",
+  "error": {
+    "type": "URLError",
+    "detail": "[WinError 10013] socket access forbidden by local environment"
+  },
+  "note": "The backend inference adapter was switched to real OpenAI-compatible settings, but the current Windows network environment blocked the outbound socket before an HTTP response was received."
+}

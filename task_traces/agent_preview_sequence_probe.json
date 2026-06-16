@@ -1,0 +1,126 @@
+{
+  "ok": true,
+  "task": "open clock and tap bottom area",
+  "context_summary": {
+    "device_id": "preview-sequence-probe-device",
+    "task": "open clock and tap bottom area",
+    "screenshot_path": "mock://clock.png",
+    "window_summary": "WindowName DisplayId Pid WinId Type Mode | clock0 0 1234 65 1 1 | Focus window: 65",
+    "focus_window": "Focus window: 65",
+    "line_count_before": 3,
+    "line_count_after": 3,
+    "compression_ratio": 1.0,
+    "screenshot_attached": true,
+    "extras": {
+      "probe": "preview_sequence_flow"
+    }
+  },
+  "inference": {
+    "summary": "Rule-based inference selected Clock from task text.",
+    "app_name_hint": "Clock",
+    "confidence": 0.55,
+    "metadata": {
+      "mode": "rule_based"
+    }
+  },
+  "adapter": {
+    "adapter": "rule_based",
+    "model": "builtin_rules",
+    "remote": false
+  },
+  "plan": {
+    "task": "open clock and tap bottom area",
+    "app_name": "Clock",
+    "steps": [
+      {
+        "step_id": "launch_clock_0",
+        "description": "Launch Clock",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "tap_center_1",
+        "description": "Tap clock center",
+        "action_hint": "click",
+        "params": {
+          "x": 360,
+          "y": 587
+        }
+      },
+      {
+        "step_id": "tap_bottom_2",
+        "description": "Tap bottom area",
+        "action_hint": "click",
+        "params": {
+          "x": 372,
+          "y": 901
+        }
+      }
+    ],
+    "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Clock from task text.",
+    "inference_confidence": 0.55
+  },
+  "simulated_queue": [
+    {
+      "step_id": "launch_clock_0",
+      "action_type": "start_ability",
+      "params": {
+        "bundle": "ohos.samples.etsclock",
+        "ability": "MainAbility"
+      },
+      "description": "Launch Clock"
+    },
+    {
+      "step_id": "tap_center_1",
+      "action_type": "click",
+      "params": {
+        "x": 360,
+        "y": 587
+      },
+      "description": "Tap clock center"
+    },
+    {
+      "step_id": "tap_bottom_2",
+      "action_type": "click",
+      "params": {
+        "x": 372,
+        "y": 901
+      },
+      "description": "Tap bottom area"
+    }
+  ],
+  "preview_decisions": [
+    {
+      "action_type": "start_ability",
+      "params": {
+        "bundle": "ohos.samples.etsclock",
+        "ability": "MainAbility"
+      },
+      "reasoning": "Executing step 1/3: Launch Clock",
+      "terminal": false
+    },
+    {
+      "action_type": "click",
+      "params": {
+        "x": 360,
+        "y": 587
+      },
+      "reasoning": "Executing step 2/3: Tap clock center",
+      "terminal": false
+    },
+    {
+      "action_type": "click",
+      "params": {
+        "x": 372,
+        "y": 901
+      },
+      "reasoning": "Executing step 3/3: Tap bottom area",
+      "terminal": false
+    }
+  ],
+  "preview_finished": true
+}

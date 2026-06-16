@@ -1,0 +1,19 @@
+[
+  {
+    "task": "open notes and inspect one note",
+    "app_name": "Notes",
+    "trace_id": "trace-001",
+    "summary": "Run for open notes and inspect one note on Notes",
+    "action_sequence": [
+      {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Notes",
+        "terminal": false
+      }
+    ]
+  }
+]

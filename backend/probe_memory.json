@@ -1,0 +1,130 @@
+[
+  {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "trace_id": "probe-trace-001",
+    "summary": "Run for 打开设置并进入显示与亮度 on Settings",
+    "action_sequence": [
+      {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Settings",
+        "terminal": false
+      },
+      {
+        "action_type": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        },
+        "reasoning": "Executing step 2/3: Open display and brightness",
+        "terminal": false
+      },
+      {
+        "action_type": "back",
+        "params": {},
+        "reasoning": "Executing step 3/3: Return to previous page",
+        "terminal": false
+      }
+    ]
+  },
+  {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "trace_id": "probe-trace-001",
+    "summary": "Run for 打开设置并进入显示与亮度 on Settings",
+    "action_sequence": [
+      {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Settings",
+        "terminal": false
+      },
+      {
+        "action_type": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        },
+        "reasoning": "Executing step 2/3: Open display and brightness",
+        "terminal": false
+      },
+      {
+        "action_type": "back",
+        "params": {},
+        "reasoning": "Executing step 3/3: Return to previous page",
+        "terminal": false
+      }
+    ]
+  },
+  {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "trace_id": "probe-trace-001",
+    "summary": "Run for 打开设置并进入显示与亮度 on Settings",
+    "action_sequence": [
+      {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Settings",
+        "terminal": false
+      },
+      {
+        "action_type": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        },
+        "reasoning": "Executing step 2/3: Open display and brightness",
+        "terminal": false
+      },
+      {
+        "action_type": "back",
+        "params": {},
+        "reasoning": "Executing step 3/3: Return to previous page",
+        "terminal": false
+      }
+    ]
+  },
+  {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "trace_id": "probe-trace-001",
+    "summary": "Run for 打开设置并进入显示与亮度 on Settings",
+    "action_sequence": [
+      {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Settings",
+        "terminal": false
+      },
+      {
+        "action_type": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        },
+        "reasoning": "Executing step 2/3: Open display and brightness",
+        "terminal": false
+      },
+      {
+        "action_type": "back",
+        "params": {},
+        "reasoning": "Executing step 3/3: Return to previous page",
+        "terminal": false
+      }
+    ]
+  }
+]

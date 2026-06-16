@@ -1,0 +1,74 @@
+{
+  "打开时钟并点击底部区域": {
+    "task": "打开时钟并点击底部区域",
+    "app_name": "Clock",
+    "steps": [
+      {
+        "step_id": "launch_clock_0",
+        "description": "Launch Clock",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "tap_center_1",
+        "description": "Tap clock center",
+        "action_hint": "click",
+        "params": {
+          "x": 360,
+          "y": 587
+        }
+      },
+      {
+        "step_id": "tap_bottom_2",
+        "description": "Tap bottom area",
+        "action_hint": "click",
+        "params": {
+          "x": 372,
+          "y": 901
+        }
+      }
+    ],
+    "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Clock from task text.",
+    "inference_confidence": 0.55
+  },
+  "open clock and tap bottom area": {
+    "task": "open clock and tap bottom area",
+    "app_name": "Clock",
+    "steps": [
+      {
+        "step_id": "launch_clock_0",
+        "description": "Launch Clock",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "tap_center_1",
+        "description": "Tap clock center",
+        "action_hint": "click",
+        "params": {
+          "x": 360,
+          "y": 587
+        }
+      },
+      {
+        "step_id": "tap_bottom_2",
+        "description": "Tap bottom area",
+        "action_hint": "click",
+        "params": {
+          "x": 372,
+          "y": 901
+        }
+      }
+    ],
+    "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Clock from task text.",
+    "inference_confidence": 0.55
+  }
+}

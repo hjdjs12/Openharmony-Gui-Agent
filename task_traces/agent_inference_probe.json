@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "task": "打开设置并进入显示与亮度",
+  "context_summary": {
+    "device_id": "probe-device",
+    "task": "打开设置并进入显示与亮度",
+    "screenshot_path": "",
+    "window_summary": "Focus window: SettingsMainAbility",
+    "extras": {
+      "probe": "agent_inference"
+    }
+  },
+  "inference": {
+    "summary": "Rule-based inference selected Settings from task text.",
+    "app_name_hint": "Settings",
+    "confidence": 0.55,
+    "metadata": {
+      "mode": "rule_based"
+    }
+  },
+  "adapter": {
+    "adapter": "rule_based",
+    "model": "builtin_rules",
+    "remote": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "report_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_optimization_report.md",
+  "preview_lines": [
+    "# Backend Optimization Report",
+    "",
+    "This report summarizes the owned server-side cloud-side optimization state for OpenHarmony GUI-Agent validation.",
+    "",
+    "## Context Compression",
+    "",
+    "- Compression ratio: `0.923`",
+    "- Input lines: `13`"
+  ]
+}

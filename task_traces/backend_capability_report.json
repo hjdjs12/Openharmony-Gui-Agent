@@ -1,0 +1,3752 @@
+{
+  "backend_modules": [
+    "backend/inference.py",
+    "backend/prompt_builder.py",
+    "backend/planner.py",
+    "backend/decider.py",
+    "backend/memory.py",
+    "backend/plan_cache.py",
+    "backend/context_builder.py",
+    "backend/run_audit.py",
+    "backend/decision_log.py",
+    "backend/simulated_runner.py",
+    "backend/strategy.py",
+    "backend/agent_pipeline.py",
+    "backend/orchestrator.py",
+    "backend/metrics.py",
+    "backend/agent_server.py",
+    "backend/sample_model_service.py",
+    "backend/agent_cli.py",
+    "backend/regression_report_export.py",
+    "backend/api_catalog_export.py",
+    "backend/api_spec_export.py",
+    "backend/task_catalog_export.py"
+  ],
+  "backend_probes": {
+    "agent_pipeline_probe": {
+      "task": "打开设置并进入显示与亮度",
+      "app_name": "Settings",
+      "plan": {
+        "task": "打开设置并进入显示与亮度",
+        "app_name": "Settings",
+        "steps": [
+          {
+            "step_id": "launch_settings_0",
+            "description": "Launch Settings",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            }
+          },
+          {
+            "step_id": "open_display_1",
+            "description": "Open display and brightness",
+            "action_hint": "click",
+            "params": {
+              "x": 349,
+              "y": 588
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to previous page",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+        "inference_summary": "Rule-based inference selected Settings from task text.",
+        "inference_confidence": 0.55
+      },
+      "decisions": [
+        {
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "com.ohos.settings",
+            "ability": "com.ohos.settings.MainAbility"
+          },
+          "reasoning": "Reused first cached action from experience memory trace probe-trace-001.",
+          "terminal": false
+        },
+        {
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "com.ohos.settings",
+            "ability": "com.ohos.settings.MainAbility"
+          },
+          "reasoning": "Executing step 1/3: Launch Settings",
+          "terminal": false
+        },
+        {
+          "action_type": "click",
+          "params": {
+            "x": 349,
+            "y": 588
+          },
+          "reasoning": "Executing step 2/3: Open display and brightness",
+          "terminal": false
+        },
+        {
+          "action_type": "back",
+          "params": {},
+          "reasoning": "Executing step 3/3: Return to previous page",
+          "terminal": false
+        }
+      ],
+      "memory_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend\\probe_memory.json"
+    },
+    "agent_server_probe": {
+      "start": {
+        "ok": true,
+        "run_id": "7fb788c3-c139-43a1-8616-6e2603d2317a",
+        "plan": {
+          "task": "打开设置并进入显示与亮度",
+          "app_name": "Settings",
+          "steps": [
+            {
+              "step_id": "launch_settings_0",
+              "description": "Launch Settings",
+              "action_hint": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              }
+            },
+            {
+              "step_id": "open_display_1",
+              "description": "Open display and brightness",
+              "action_hint": "click",
+              "params": {
+                "x": 349,
+                "y": 588
+              }
+            },
+            {
+              "step_id": "return_2",
+              "description": "Return to previous page",
+              "action_hint": "back",
+              "params": {}
+            }
+          ],
+          "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+          "inference_summary": "Rule-based inference selected Settings from task text.",
+          "inference_confidence": 0.55
+        }
+      },
+      "decide_1": {
+        "ok": true,
+        "decision": {
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "com.ohos.settings",
+            "ability": "com.ohos.settings.MainAbility"
+          },
+          "reasoning": "Reused first cached action from experience memory trace agent-server-probe-trace.",
+          "terminal": false
+        }
+      },
+      "decide_2": {
+        "ok": true,
+        "decision": {
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "com.ohos.settings",
+            "ability": "com.ohos.settings.MainAbility"
+          },
+          "reasoning": "Executing step 1/3: Launch Settings",
+          "terminal": false
+        }
+      },
+      "finish": {
+        "ok": true
+      }
+    },
+    "http_model_probe": {
+      "run_id": "5f65da91-b19f-42d0-805e-0bebd347c6a0",
+      "app_name": "Settings",
+      "plan": {
+        "task": "打开设置并进入显示与亮度",
+        "app_name": "Settings",
+        "steps": [
+          {
+            "step_id": "launch_settings_0",
+            "description": "Launch Settings",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            }
+          },
+          {
+            "step_id": "open_display_1",
+            "description": "Open display and brightness",
+            "action_hint": "click",
+            "params": {
+              "x": 349,
+              "y": 588
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to previous page",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'http_stub'}",
+        "inference_summary": "Stub HTTP model selected Settings from provided task.",
+        "inference_confidence": 0.87
+      }
+    },
+    "agent_optimization_probe": {
+      "plan": {
+        "task": "打开设置并进入显示与亮度",
+        "app_name": "Settings",
+        "steps": [
+          {
+            "step_id": "launch_settings_0",
+            "description": "Launch Settings",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            }
+          },
+          {
+            "step_id": "open_display_1",
+            "description": "Open display and brightness",
+            "action_hint": "click",
+            "params": {
+              "x": 349,
+              "y": 588
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to previous page",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+        "inference_summary": "Rule-based inference selected Settings from task text.",
+        "inference_confidence": 0.55
+      },
+      "context_summary": {
+        "device_id": "opt-device",
+        "task": "打开设置并进入显示与亮度",
+        "screenshot_path": "mock://screen.png",
+        "window_summary": "WindowName           DisplayId Pid     WinId Type Mode | settings0            0         1234    65    1    1 | SystemUi_StatusBar   0         981     6     2108 102 | Focus window: 65",
+        "extras": {
+          "retry": 0,
+          "network": "local"
+        }
+      },
+      "decision": {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Settings",
+        "terminal": false
+      },
+      "audit": {
+        "run_id": "63890545-2010-484a-8bbc-46514146d564",
+        "started_at": 1781535598.5592635,
+        "duration_seconds": 0.0,
+        "event_count": 2,
+        "events": [
+          {
+            "kind": "run_started",
+            "timestamp": 1781535598.5592663,
+            "payload": {
+              "task": "打开设置并进入显示与亮度",
+              "app_name": "Settings"
+            }
+          },
+          {
+            "kind": "decision_made",
+            "timestamp": 1781535598.5593557,
+            "payload": {
+              "action_type": "start_ability",
+              "terminal": false,
+              "context": {
+                "device_id": "opt-device",
+                "task": "打开设置并进入显示与亮度",
+                "screenshot_path": "mock://screen.png",
+                "window_summary": "WindowName           DisplayId Pid     WinId Type Mode | settings0            0         1234    65    1    1 | SystemUi_StatusBar   0         981     6     2108 102 | Focus window: 65",
+                "extras": {
+                  "retry": 0,
+                  "network": "local"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "agent_cache_probe": {
+      "first_run_id": "25de4cf7-6a59-40cc-a359-9b01f184dcbf",
+      "second_run_id": "b55ed6c9-4829-453c-acb0-ae3ae289e024",
+      "first_duration_seconds": 0.00063,
+      "second_duration_seconds": 3.3e-05,
+      "second_plan_reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+      "second_inference_summary": "Rule-based inference selected Settings from task text."
+    },
+    "agent_simulation_probe": {
+      "ok": true,
+      "simulation": {
+        "task": "打开时钟并点击底部区域",
+        "app_name": "Clock",
+        "queue": [
+          {
+            "step_id": "launch_clock_0",
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "ohos.samples.etsclock",
+              "ability": "MainAbility"
+            },
+            "description": "Launch Clock"
+          },
+          {
+            "step_id": "tap_center_1",
+            "action_type": "click",
+            "params": {
+              "x": 360,
+              "y": 587
+            },
+            "description": "Tap clock center"
+          },
+          {
+            "step_id": "tap_bottom_2",
+            "action_type": "click",
+            "params": {
+              "x": 372,
+              "y": 901
+            },
+            "description": "Tap bottom area"
+          }
+        ]
+      }
+    },
+    "agent_queue_probe": {
+      "task": "打开时钟并点击底部区域",
+      "app_name": "Clock",
+      "queue": [
+        {
+          "step_id": "launch_clock_0",
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "ohos.samples.etsclock",
+            "ability": "MainAbility"
+          },
+          "description": "Launch Clock"
+        },
+        {
+          "step_id": "tap_center_1",
+          "action_type": "click",
+          "params": {
+            "x": 360,
+            "y": 587
+          },
+          "description": "Tap clock center"
+        },
+        {
+          "step_id": "tap_bottom_2",
+          "action_type": "click",
+          "params": {
+            "x": 372,
+            "y": 901
+          },
+          "description": "Tap bottom area"
+        }
+      ]
+    },
+    "orchestrator_probe": {
+      "start": {
+        "ok": true,
+        "orchestration_id": "8bd4ab85-baa1-4d16-8ae6-d9c3f66c27e2",
+        "run_id": "9f021e57-2f3c-499a-96cd-2ca7c49209d4"
+      },
+      "actions": {
+        "ok": true,
+        "actions": [
+          {
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "ohos.samples.etsclock",
+              "ability": "MainAbility"
+            },
+            "reasoning": "Executing step 1/3: Launch Clock",
+            "terminal": false
+          },
+          {
+            "action_type": "click",
+            "params": {
+              "x": 360,
+              "y": 587
+            },
+            "reasoning": "Executing step 2/3: Tap clock center",
+            "terminal": false
+          },
+          {
+            "action_type": "click",
+            "params": {
+              "x": 372,
+              "y": 901
+            },
+            "reasoning": "Executing step 3/3: Tap bottom area",
+            "terminal": false
+          }
+        ]
+      },
+      "finish": {
+        "ok": true
+      }
+    },
+    "agent_batch_probe": {
+      "batch": {
+        "ok": true,
+        "orchestrations": [
+          {
+            "orchestration_id": "dbc44ea2-dda5-4908-9dbc-ce18303ef5cd",
+            "run_id": "df64aa07-bf98-44db-a986-a81219b5c24e",
+            "task": "打开设置并进入显示与亮度"
+          },
+          {
+            "orchestration_id": "c3d7a1de-4172-43af-9cf8-3a9881cf3deb",
+            "run_id": "45be9e8f-9521-4b0f-88ce-af4bae504580",
+            "task": "打开备忘录并查看一条笔记"
+          },
+          {
+            "orchestration_id": "0ce6c610-d4df-4bfa-ae06-7800b354b29b",
+            "run_id": "7ad70ffe-2353-4045-8aae-405fbf972364",
+            "task": "打开时钟并点击底部区域"
+          }
+        ]
+      },
+      "metrics": {
+        "metrics": {
+          "started_at": 1781537007.1384242,
+          "total_runs_started": 3,
+          "total_runs_finished": 0,
+          "total_decisions": 0,
+          "total_memory_hits": 0,
+          "uptime_seconds": 0.782
+        }
+      }
+    },
+    "agent_multiturn_probe": {
+      "strategy": {
+        "planner_mode": "rule_based",
+        "inference_mode": "rule_based",
+        "enable_memory_reuse": true,
+        "enable_context_compression": true,
+        "max_decision_steps": 2
+      },
+      "decisions": [
+        {
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "com.ohos.settings",
+            "ability": "com.ohos.settings.MainAbility"
+          },
+          "reasoning": "Executing step 1/3: Launch Settings",
+          "terminal": false
+        },
+        {
+          "action_type": "click",
+          "params": {
+            "x": 349,
+            "y": 588
+          },
+          "reasoning": "Executing step 2/3: Open display and brightness",
+          "terminal": false
+        },
+        {
+          "action_type": "finish",
+          "params": {},
+          "reasoning": "Decision budget exhausted at 2 steps.",
+          "terminal": true
+        }
+      ],
+      "audit": {
+        "run_id": "3eece0e6-2c16-4698-af9f-3acff6547bd8",
+        "started_at": 1781537714.7268894,
+        "duration_seconds": 0.012,
+        "event_count": 5,
+        "events": [
+          {
+            "kind": "run_started",
+            "timestamp": 1781537714.7269006,
+            "payload": {
+              "task": "打开设置并进入显示与亮度",
+              "app_name": "Settings",
+              "strategy": {
+                "planner_mode": "rule_based",
+                "inference_mode": "rule_based",
+                "enable_memory_reuse": true,
+                "enable_context_compression": true,
+                "max_decision_steps": 2
+              }
+            }
+          },
+          {
+            "kind": "plan_cached",
+            "timestamp": 1781537714.7269056,
+            "payload": {
+              "cached": false
+            }
+          },
+          {
+            "kind": "decision_made",
+            "timestamp": 1781537714.7269442,
+            "payload": {
+              "action_type": "start_ability",
+              "terminal": false,
+              "context": {
+                "device_id": "multiturn-device",
+                "task": "打开设置并进入显示与亮度",
+                "screenshot_path": "",
+                "window_summary": "Focus window: 65",
+                "extras": {
+                  "step_index": 0
+                }
+              }
+            }
+          },
+          {
+            "kind": "decision_made",
+            "timestamp": 1781537714.7279196,
+            "payload": {
+              "action_type": "click",
+              "terminal": false,
+              "context": {
+                "device_id": "multiturn-device",
+                "task": "打开设置并进入显示与亮度",
+                "screenshot_path": "",
+                "window_summary": "Focus window: 66",
+                "extras": {
+                  "step_index": 1
+                }
+              }
+            }
+          },
+          {
+            "kind": "decision_budget_exhausted",
+            "timestamp": 1781537714.7386198,
+            "payload": {
+              "max_decision_steps": 2
+            }
+          }
+        ]
+      }
+    },
+    "openai_compat_probe": {
+      "run_id": "c718d871-f560-4d5d-b379-df37acd81083",
+      "plan": {
+        "task": "打开备忘录并查看一条笔记",
+        "app_name": "Notes",
+        "steps": [
+          {
+            "step_id": "launch_notes_0",
+            "description": "Launch Notes",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.note",
+              "ability": "MainAbility"
+            }
+          },
+          {
+            "step_id": "open_note_1",
+            "description": "Open a note detail",
+            "action_hint": "click",
+            "params": {
+              "x": 252,
+              "y": 547
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to list",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'openai_compatible_stub'}",
+        "inference_summary": "OpenAI-compatible stub selected Notes.",
+        "inference_confidence": 0.91
+      }
+    },
+    "backend_benchmark_probe": {
+      "model_info": {
+        "payload": {
+          "model": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          }
+        },
+        "duration_ms": 193.97
+      },
+      "start_run": {
+        "payload": {
+          "ok": true,
+          "run_id": "348d451c-421e-47ec-9fde-6ecce087a9fb",
+          "plan": {
+            "task": "打开设置并进入显示与亮度",
+            "app_name": "Settings",
+            "steps": [
+              {
+                "step_id": "launch_settings_0",
+                "description": "Launch Settings",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                }
+              },
+              {
+                "step_id": "open_display_1",
+                "description": "Open display and brightness",
+                "action_hint": "click",
+                "params": {
+                  "x": 349,
+                  "y": 588
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to previous page",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Settings from task text.",
+            "inference_confidence": 0.55
+          }
+        },
+        "duration_ms": 2.185
+      },
+      "decide": {
+        "payload": {
+          "ok": true,
+          "decision": {
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            },
+            "reasoning": "Reused first cached action from experience memory trace agent-server-probe-trace.",
+            "terminal": false
+          }
+        },
+        "duration_ms": 19.905
+      },
+      "metrics": {
+        "payload": {
+          "metrics": {
+            "started_at": 1781538028.3906012,
+            "total_runs_started": 1,
+            "total_runs_finished": 0,
+            "total_decisions": 0,
+            "total_memory_hits": 1,
+            "uptime_seconds": 0.726
+          }
+        },
+        "duration_ms": 0.936
+      }
+    },
+    "backend_validation_summary": {
+      "backend_files": [
+        "backend/inference.py",
+        "backend/prompt_builder.py",
+        "backend/planner.py",
+        "backend/decider.py",
+        "backend/memory.py",
+        "backend/plan_cache.py",
+        "backend/context_builder.py",
+        "backend/run_audit.py",
+        "backend/decision_log.py",
+        "backend/simulated_runner.py",
+        "backend/agent_pipeline.py",
+        "backend/orchestrator.py",
+        "backend/agent_server.py",
+        "backend/metrics.py"
+      ],
+      "probes": {
+        "agent_pipeline_probe": {
+          "task": "打开设置并进入显示与亮度",
+          "app_name": "Settings",
+          "plan": {
+            "task": "打开设置并进入显示与亮度",
+            "app_name": "Settings",
+            "steps": [
+              {
+                "step_id": "launch_settings_0",
+                "description": "Launch Settings",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                }
+              },
+              {
+                "step_id": "open_display_1",
+                "description": "Open display and brightness",
+                "action_hint": "click",
+                "params": {
+                  "x": 349,
+                  "y": 588
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to previous page",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Settings from task text.",
+            "inference_confidence": 0.55
+          },
+          "decisions": [
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "reasoning": "Reused first cached action from experience memory trace probe-trace-001.",
+              "terminal": false
+            },
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Settings",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 349,
+                "y": 588
+              },
+              "reasoning": "Executing step 2/3: Open display and brightness",
+              "terminal": false
+            },
+            {
+              "action_type": "back",
+              "params": {},
+              "reasoning": "Executing step 3/3: Return to previous page",
+              "terminal": false
+            }
+          ],
+          "memory_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend\\probe_memory.json"
+        },
+        "agent_server_probe": {
+          "start": {
+            "ok": true,
+            "run_id": "7fb788c3-c139-43a1-8616-6e2603d2317a",
+            "plan": {
+              "task": "打开设置并进入显示与亮度",
+              "app_name": "Settings",
+              "steps": [
+                {
+                  "step_id": "launch_settings_0",
+                  "description": "Launch Settings",
+                  "action_hint": "start_ability",
+                  "params": {
+                    "bundle": "com.ohos.settings",
+                    "ability": "com.ohos.settings.MainAbility"
+                  }
+                },
+                {
+                  "step_id": "open_display_1",
+                  "description": "Open display and brightness",
+                  "action_hint": "click",
+                  "params": {
+                    "x": 349,
+                    "y": 588
+                  }
+                },
+                {
+                  "step_id": "return_2",
+                  "description": "Return to previous page",
+                  "action_hint": "back",
+                  "params": {}
+                }
+              ],
+              "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+              "inference_summary": "Rule-based inference selected Settings from task text.",
+              "inference_confidence": 0.55
+            }
+          },
+          "decide_1": {
+            "ok": true,
+            "decision": {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "reasoning": "Reused first cached action from experience memory trace agent-server-probe-trace.",
+              "terminal": false
+            }
+          },
+          "decide_2": {
+            "ok": true,
+            "decision": {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Settings",
+              "terminal": false
+            }
+          },
+          "finish": {
+            "ok": true
+          }
+        },
+        "http_model_probe": {
+          "run_id": "5f65da91-b19f-42d0-805e-0bebd347c6a0",
+          "app_name": "Settings",
+          "plan": {
+            "task": "打开设置并进入显示与亮度",
+            "app_name": "Settings",
+            "steps": [
+              {
+                "step_id": "launch_settings_0",
+                "description": "Launch Settings",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                }
+              },
+              {
+                "step_id": "open_display_1",
+                "description": "Open display and brightness",
+                "action_hint": "click",
+                "params": {
+                  "x": 349,
+                  "y": 588
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to previous page",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'http_stub'}",
+            "inference_summary": "Stub HTTP model selected Settings from provided task.",
+            "inference_confidence": 0.87
+          }
+        },
+        "agent_optimization_probe": {
+          "plan": {
+            "task": "打开设置并进入显示与亮度",
+            "app_name": "Settings",
+            "steps": [
+              {
+                "step_id": "launch_settings_0",
+                "description": "Launch Settings",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                }
+              },
+              {
+                "step_id": "open_display_1",
+                "description": "Open display and brightness",
+                "action_hint": "click",
+                "params": {
+                  "x": 349,
+                  "y": 588
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to previous page",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Settings from task text.",
+            "inference_confidence": 0.55
+          },
+          "context_summary": {
+            "device_id": "opt-device",
+            "task": "打开设置并进入显示与亮度",
+            "screenshot_path": "mock://screen.png",
+            "window_summary": "WindowName           DisplayId Pid     WinId Type Mode | settings0            0         1234    65    1    1 | SystemUi_StatusBar   0         981     6     2108 102 | Focus window: 65",
+            "extras": {
+              "retry": 0,
+              "network": "local"
+            }
+          },
+          "decision": {
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            },
+            "reasoning": "Executing step 1/3: Launch Settings",
+            "terminal": false
+          },
+          "audit": {
+            "run_id": "63890545-2010-484a-8bbc-46514146d564",
+            "started_at": 1781535598.5592635,
+            "duration_seconds": 0.0,
+            "event_count": 2,
+            "events": [
+              {
+                "kind": "run_started",
+                "timestamp": 1781535598.5592663,
+                "payload": {
+                  "task": "打开设置并进入显示与亮度",
+                  "app_name": "Settings"
+                }
+              },
+              {
+                "kind": "decision_made",
+                "timestamp": 1781535598.5593557,
+                "payload": {
+                  "action_type": "start_ability",
+                  "terminal": false,
+                  "context": {
+                    "device_id": "opt-device",
+                    "task": "打开设置并进入显示与亮度",
+                    "screenshot_path": "mock://screen.png",
+                    "window_summary": "WindowName           DisplayId Pid     WinId Type Mode | settings0            0         1234    65    1    1 | SystemUi_StatusBar   0         981     6     2108 102 | Focus window: 65",
+                    "extras": {
+                      "retry": 0,
+                      "network": "local"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "agent_cache_probe": {
+          "first_run_id": "25de4cf7-6a59-40cc-a359-9b01f184dcbf",
+          "second_run_id": "b55ed6c9-4829-453c-acb0-ae3ae289e024",
+          "first_duration_seconds": 0.00063,
+          "second_duration_seconds": 3.3e-05,
+          "second_plan_reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+          "second_inference_summary": "Rule-based inference selected Settings from task text."
+        },
+        "agent_simulation_probe": {
+          "ok": true,
+          "simulation": {
+            "task": "打开时钟并点击底部区域",
+            "app_name": "Clock",
+            "queue": [
+              {
+                "step_id": "launch_clock_0",
+                "action_type": "start_ability",
+                "params": {
+                  "bundle": "ohos.samples.etsclock",
+                  "ability": "MainAbility"
+                },
+                "description": "Launch Clock"
+              },
+              {
+                "step_id": "tap_center_1",
+                "action_type": "click",
+                "params": {
+                  "x": 360,
+                  "y": 587
+                },
+                "description": "Tap clock center"
+              },
+              {
+                "step_id": "tap_bottom_2",
+                "action_type": "click",
+                "params": {
+                  "x": 372,
+                  "y": 901
+                },
+                "description": "Tap bottom area"
+              }
+            ]
+          }
+        },
+        "agent_queue_probe": {
+          "task": "打开时钟并点击底部区域",
+          "app_name": "Clock",
+          "queue": [
+            {
+              "step_id": "launch_clock_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "ohos.samples.etsclock",
+                "ability": "MainAbility"
+              },
+              "description": "Launch Clock"
+            },
+            {
+              "step_id": "tap_center_1",
+              "action_type": "click",
+              "params": {
+                "x": 360,
+                "y": 587
+              },
+              "description": "Tap clock center"
+            },
+            {
+              "step_id": "tap_bottom_2",
+              "action_type": "click",
+              "params": {
+                "x": 372,
+                "y": 901
+              },
+              "description": "Tap bottom area"
+            }
+          ]
+        },
+        "orchestrator_probe": {
+          "start": {
+            "ok": true,
+            "orchestration_id": "8bd4ab85-baa1-4d16-8ae6-d9c3f66c27e2",
+            "run_id": "9f021e57-2f3c-499a-96cd-2ca7c49209d4"
+          },
+          "actions": {
+            "ok": true,
+            "actions": [
+              {
+                "action_type": "start_ability",
+                "params": {
+                  "bundle": "ohos.samples.etsclock",
+                  "ability": "MainAbility"
+                },
+                "reasoning": "Executing step 1/3: Launch Clock",
+                "terminal": false
+              },
+              {
+                "action_type": "click",
+                "params": {
+                  "x": 360,
+                  "y": 587
+                },
+                "reasoning": "Executing step 2/3: Tap clock center",
+                "terminal": false
+              },
+              {
+                "action_type": "click",
+                "params": {
+                  "x": 372,
+                  "y": 901
+                },
+                "reasoning": "Executing step 3/3: Tap bottom area",
+                "terminal": false
+              }
+            ]
+          },
+          "finish": {
+            "ok": true
+          }
+        },
+        "agent_batch_probe": {
+          "batch": {
+            "ok": true,
+            "orchestrations": [
+              {
+                "orchestration_id": "dbc44ea2-dda5-4908-9dbc-ce18303ef5cd",
+                "run_id": "df64aa07-bf98-44db-a986-a81219b5c24e",
+                "task": "打开设置并进入显示与亮度"
+              },
+              {
+                "orchestration_id": "c3d7a1de-4172-43af-9cf8-3a9881cf3deb",
+                "run_id": "45be9e8f-9521-4b0f-88ce-af4bae504580",
+                "task": "打开备忘录并查看一条笔记"
+              },
+              {
+                "orchestration_id": "0ce6c610-d4df-4bfa-ae06-7800b354b29b",
+                "run_id": "7ad70ffe-2353-4045-8aae-405fbf972364",
+                "task": "打开时钟并点击底部区域"
+              }
+            ]
+          },
+          "metrics": {
+            "metrics": {
+              "started_at": 1781537007.1384242,
+              "total_runs_started": 3,
+              "total_runs_finished": 0,
+              "total_decisions": 0,
+              "total_memory_hits": 0,
+              "uptime_seconds": 0.782
+            }
+          }
+        },
+        "agent_multiturn_probe": {
+          "strategy": {
+            "planner_mode": "rule_based",
+            "inference_mode": "rule_based",
+            "enable_memory_reuse": true,
+            "enable_context_compression": true,
+            "max_decision_steps": 2
+          },
+          "decisions": [
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Settings",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 349,
+                "y": 588
+              },
+              "reasoning": "Executing step 2/3: Open display and brightness",
+              "terminal": false
+            },
+            {
+              "action_type": "finish",
+              "params": {},
+              "reasoning": "Decision budget exhausted at 2 steps.",
+              "terminal": true
+            }
+          ],
+          "audit": {
+            "run_id": "3eece0e6-2c16-4698-af9f-3acff6547bd8",
+            "started_at": 1781537714.7268894,
+            "duration_seconds": 0.012,
+            "event_count": 5,
+            "events": [
+              {
+                "kind": "run_started",
+                "timestamp": 1781537714.7269006,
+                "payload": {
+                  "task": "打开设置并进入显示与亮度",
+                  "app_name": "Settings",
+                  "strategy": {
+                    "planner_mode": "rule_based",
+                    "inference_mode": "rule_based",
+                    "enable_memory_reuse": true,
+                    "enable_context_compression": true,
+                    "max_decision_steps": 2
+                  }
+                }
+              },
+              {
+                "kind": "plan_cached",
+                "timestamp": 1781537714.7269056,
+                "payload": {
+                  "cached": false
+                }
+              },
+              {
+                "kind": "decision_made",
+                "timestamp": 1781537714.7269442,
+                "payload": {
+                  "action_type": "start_ability",
+                  "terminal": false,
+                  "context": {
+                    "device_id": "multiturn-device",
+                    "task": "打开设置并进入显示与亮度",
+                    "screenshot_path": "",
+                    "window_summary": "Focus window: 65",
+                    "extras": {
+                      "step_index": 0
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "decision_made",
+                "timestamp": 1781537714.7279196,
+                "payload": {
+                  "action_type": "click",
+                  "terminal": false,
+                  "context": {
+                    "device_id": "multiturn-device",
+                    "task": "打开设置并进入显示与亮度",
+                    "screenshot_path": "",
+                    "window_summary": "Focus window: 66",
+                    "extras": {
+                      "step_index": 1
+                    }
+                  }
+                }
+              },
+              {
+                "kind": "decision_budget_exhausted",
+                "timestamp": 1781537714.7386198,
+                "payload": {
+                  "max_decision_steps": 2
+                }
+              }
+            ]
+          }
+        },
+        "openai_compat_probe": {
+          "run_id": "c718d871-f560-4d5d-b379-df37acd81083",
+          "plan": {
+            "task": "打开备忘录并查看一条笔记",
+            "app_name": "Notes",
+            "steps": [
+              {
+                "step_id": "launch_notes_0",
+                "description": "Launch Notes",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.note",
+                  "ability": "MainAbility"
+                }
+              },
+              {
+                "step_id": "open_note_1",
+                "description": "Open a note detail",
+                "action_hint": "click",
+                "params": {
+                  "x": 252,
+                  "y": 547
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to list",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'openai_compatible_stub'}",
+            "inference_summary": "OpenAI-compatible stub selected Notes.",
+            "inference_confidence": 0.91
+          }
+        },
+        "agent_inference_probe": {
+          "ok": true,
+          "task": "打开设置并进入显示与亮度",
+          "context_summary": {
+            "device_id": "probe-device",
+            "task": "打开设置并进入显示与亮度",
+            "screenshot_path": "",
+            "window_summary": "Focus window: SettingsMainAbility",
+            "extras": {
+              "probe": "agent_inference"
+            }
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Settings from task text.",
+            "app_name_hint": "Settings",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          }
+        },
+        "context_optimization_probe": {
+          "ok": true,
+          "context_summary": {
+            "device_id": "context-probe-device",
+            "task": "打开设置并进入显示与亮度",
+            "screenshot_path": "mock://screen.png",
+            "window_summary": "WindowName DisplayId Pid WinId Type Mode | settings0 0 1234 65 1 1 | SystemUi_StatusBar 0 981 6 2108 102 | Focus window: 65 | Node line 1 | Node line 2 | Node line 3 | Node line 4 | Node line 5 | Node line 6 | Node line 7 | Node line 8",
+            "focus_window": "Focus window: 65",
+            "line_count_before": 13,
+            "line_count_after": 12,
+            "compression_ratio": 0.923,
+            "screenshot_attached": true,
+            "extras": {
+              "network": "cloud-assisted",
+              "probe": "context_optimization"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          }
+        },
+        "agent_analysis_probe": {
+          "ok": true,
+          "task": "打开时钟并点击底部区域",
+          "context_summary": {
+            "device_id": "analysis-probe-device",
+            "task": "打开时钟并点击底部区域",
+            "screenshot_path": "mock://clock.png",
+            "window_summary": "WindowName DisplayId Pid WinId Type Mode | clock0 0 1234 65 1 1 | Focus window: 65",
+            "focus_window": "Focus window: 65",
+            "line_count_before": 3,
+            "line_count_after": 3,
+            "compression_ratio": 1.0,
+            "screenshot_attached": true,
+            "extras": {
+              "probe": "analysis_flow"
+            }
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Clock from task text.",
+            "app_name_hint": "Clock",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          },
+          "plan": {
+            "task": "打开时钟并点击底部区域",
+            "app_name": "Clock",
+            "steps": [
+              {
+                "step_id": "launch_clock_0",
+                "description": "Launch Clock",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "ohos.samples.etsclock",
+                  "ability": "MainAbility"
+                }
+              },
+              {
+                "step_id": "tap_center_1",
+                "description": "Tap clock center",
+                "action_hint": "click",
+                "params": {
+                  "x": 360,
+                  "y": 587
+                }
+              },
+              {
+                "step_id": "tap_bottom_2",
+                "description": "Tap bottom area",
+                "action_hint": "click",
+                "params": {
+                  "x": 372,
+                  "y": 901
+                }
+              }
+            ],
+            "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Clock from task text.",
+            "inference_confidence": 0.55
+          },
+          "simulated_queue": [
+            {
+              "step_id": "launch_clock_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "ohos.samples.etsclock",
+                "ability": "MainAbility"
+              },
+              "description": "Launch Clock"
+            },
+            {
+              "step_id": "tap_center_1",
+              "action_type": "click",
+              "params": {
+                "x": 360,
+                "y": 587
+              },
+              "description": "Tap clock center"
+            },
+            {
+              "step_id": "tap_bottom_2",
+              "action_type": "click",
+              "params": {
+                "x": 372,
+                "y": 901
+              },
+              "description": "Tap bottom area"
+            }
+          ]
+        },
+        "agent_preview_probe": {
+          "ok": true,
+          "task": "open settings and enter display and brightness",
+          "context_summary": {
+            "device_id": "preview-probe-device",
+            "task": "open settings and enter display and brightness",
+            "screenshot_path": "mock://settings.png",
+            "window_summary": "WindowName DisplayId Pid WinId Type Mode | settings0 0 1234 65 1 1 | Focus window: 65",
+            "focus_window": "Focus window: 65",
+            "line_count_before": 3,
+            "line_count_after": 3,
+            "compression_ratio": 1.0,
+            "screenshot_attached": true,
+            "extras": {
+              "probe": "preview_flow"
+            }
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Settings from task text.",
+            "app_name_hint": "Settings",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          },
+          "plan": {
+            "task": "open settings and enter display and brightness",
+            "app_name": "Settings",
+            "steps": [
+              {
+                "step_id": "launch_settings_0",
+                "description": "Launch Settings",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                }
+              },
+              {
+                "step_id": "open_display_1",
+                "description": "Open display and brightness",
+                "action_hint": "click",
+                "params": {
+                  "x": 349,
+                  "y": 588
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to previous page",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Settings from task text.",
+            "inference_confidence": 0.55
+          },
+          "simulated_queue": [
+            {
+              "step_id": "launch_settings_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "description": "Launch Settings"
+            },
+            {
+              "step_id": "open_display_1",
+              "action_type": "click",
+              "params": {
+                "x": 349,
+                "y": 588
+              },
+              "description": "Open display and brightness"
+            },
+            {
+              "step_id": "return_2",
+              "action_type": "back",
+              "params": {},
+              "description": "Return to previous page"
+            }
+          ],
+          "preview_decision": {
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            },
+            "reasoning": "Executing step 1/3: Launch Settings",
+            "terminal": false
+          }
+        },
+        "agent_preview_sequence_probe": {
+          "ok": true,
+          "task": "open clock and tap bottom area",
+          "context_summary": {
+            "device_id": "preview-sequence-probe-device",
+            "task": "open clock and tap bottom area",
+            "screenshot_path": "mock://clock.png",
+            "window_summary": "WindowName DisplayId Pid WinId Type Mode | clock0 0 1234 65 1 1 | Focus window: 65",
+            "focus_window": "Focus window: 65",
+            "line_count_before": 3,
+            "line_count_after": 3,
+            "compression_ratio": 1.0,
+            "screenshot_attached": true,
+            "extras": {
+              "probe": "preview_sequence_flow"
+            }
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Clock from task text.",
+            "app_name_hint": "Clock",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          },
+          "plan": {
+            "task": "open clock and tap bottom area",
+            "app_name": "Clock",
+            "steps": [
+              {
+                "step_id": "launch_clock_0",
+                "description": "Launch Clock",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "ohos.samples.etsclock",
+                  "ability": "MainAbility"
+                }
+              },
+              {
+                "step_id": "tap_center_1",
+                "description": "Tap clock center",
+                "action_hint": "click",
+                "params": {
+                  "x": 360,
+                  "y": 587
+                }
+              },
+              {
+                "step_id": "tap_bottom_2",
+                "description": "Tap bottom area",
+                "action_hint": "click",
+                "params": {
+                  "x": 372,
+                  "y": 901
+                }
+              }
+            ],
+            "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Clock from task text.",
+            "inference_confidence": 0.55
+          },
+          "simulated_queue": [
+            {
+              "step_id": "launch_clock_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "ohos.samples.etsclock",
+                "ability": "MainAbility"
+              },
+              "description": "Launch Clock"
+            },
+            {
+              "step_id": "tap_center_1",
+              "action_type": "click",
+              "params": {
+                "x": 360,
+                "y": 587
+              },
+              "description": "Tap clock center"
+            },
+            {
+              "step_id": "tap_bottom_2",
+              "action_type": "click",
+              "params": {
+                "x": 372,
+                "y": 901
+              },
+              "description": "Tap bottom area"
+            }
+          ],
+          "preview_decisions": [
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "ohos.samples.etsclock",
+                "ability": "MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Clock",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 360,
+                "y": 587
+              },
+              "reasoning": "Executing step 2/3: Tap clock center",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 372,
+                "y": 901
+              },
+              "reasoning": "Executing step 3/3: Tap bottom area",
+              "terminal": false
+            }
+          ],
+          "preview_finished": true
+        },
+        "agent_preview_batch_probe": {
+          "ok": true,
+          "device_id": "preview-batch-probe-device",
+          "count": 3,
+          "results": [
+            {
+              "task": "open settings and enter display and brightness",
+              "context_summary": {
+                "device_id": "preview-batch-probe-device",
+                "task": "open settings and enter display and brightness",
+                "screenshot_path": "",
+                "window_summary": "",
+                "focus_window": "",
+                "line_count_before": 0,
+                "line_count_after": 0,
+                "compression_ratio": 1.0,
+                "screenshot_attached": false,
+                "extras": {}
+              },
+              "inference": {
+                "summary": "Rule-based inference selected Settings from task text.",
+                "app_name_hint": "Settings",
+                "confidence": 0.55,
+                "metadata": {
+                  "mode": "rule_based"
+                }
+              },
+              "adapter": {
+                "adapter": "rule_based",
+                "model": "builtin_rules",
+                "remote": false
+              },
+              "plan": {
+                "task": "open settings and enter display and brightness",
+                "app_name": "Settings",
+                "steps": [
+                  {
+                    "step_id": "launch_settings_0",
+                    "description": "Launch Settings",
+                    "action_hint": "start_ability",
+                    "params": {
+                      "bundle": "com.ohos.settings",
+                      "ability": "com.ohos.settings.MainAbility"
+                    }
+                  },
+                  {
+                    "step_id": "open_display_1",
+                    "description": "Open display and brightness",
+                    "action_hint": "click",
+                    "params": {
+                      "x": 349,
+                      "y": 588
+                    }
+                  },
+                  {
+                    "step_id": "return_2",
+                    "description": "Return to previous page",
+                    "action_hint": "back",
+                    "params": {}
+                  }
+                ],
+                "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+                "inference_summary": "Rule-based inference selected Settings from task text.",
+                "inference_confidence": 0.55
+              },
+              "simulated_queue": [
+                {
+                  "step_id": "launch_settings_0",
+                  "action_type": "start_ability",
+                  "params": {
+                    "bundle": "com.ohos.settings",
+                    "ability": "com.ohos.settings.MainAbility"
+                  },
+                  "description": "Launch Settings"
+                },
+                {
+                  "step_id": "open_display_1",
+                  "action_type": "click",
+                  "params": {
+                    "x": 349,
+                    "y": 588
+                  },
+                  "description": "Open display and brightness"
+                },
+                {
+                  "step_id": "return_2",
+                  "action_type": "back",
+                  "params": {},
+                  "description": "Return to previous page"
+                }
+              ],
+              "preview_decisions": [
+                {
+                  "action_type": "start_ability",
+                  "params": {
+                    "bundle": "com.ohos.settings",
+                    "ability": "com.ohos.settings.MainAbility"
+                  },
+                  "reasoning": "Executing step 1/3: Launch Settings",
+                  "terminal": false
+                },
+                {
+                  "action_type": "click",
+                  "params": {
+                    "x": 349,
+                    "y": 588
+                  },
+                  "reasoning": "Executing step 2/3: Open display and brightness",
+                  "terminal": false
+                }
+              ],
+              "preview_finished": false
+            },
+            {
+              "task": "open notes and inspect one note",
+              "context_summary": {
+                "device_id": "preview-batch-probe-device",
+                "task": "open notes and inspect one note",
+                "screenshot_path": "",
+                "window_summary": "",
+                "focus_window": "",
+                "line_count_before": 0,
+                "line_count_after": 0,
+                "compression_ratio": 1.0,
+                "screenshot_attached": false,
+                "extras": {}
+              },
+              "inference": {
+                "summary": "Rule-based inference selected Notes from task text.",
+                "app_name_hint": "Notes",
+                "confidence": 0.55,
+                "metadata": {
+                  "mode": "rule_based"
+                }
+              },
+              "adapter": {
+                "adapter": "rule_based",
+                "model": "builtin_rules",
+                "remote": false
+              },
+              "plan": {
+                "task": "open notes and inspect one note",
+                "app_name": "Notes",
+                "steps": [
+                  {
+                    "step_id": "launch_notes_0",
+                    "description": "Launch Notes",
+                    "action_hint": "start_ability",
+                    "params": {
+                      "bundle": "com.ohos.note",
+                      "ability": "MainAbility"
+                    }
+                  },
+                  {
+                    "step_id": "open_note_1",
+                    "description": "Open a note detail",
+                    "action_hint": "click",
+                    "params": {
+                      "x": 252,
+                      "y": 547
+                    }
+                  },
+                  {
+                    "step_id": "return_2",
+                    "description": "Return to list",
+                    "action_hint": "back",
+                    "params": {}
+                  }
+                ],
+                "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+                "inference_summary": "Rule-based inference selected Notes from task text.",
+                "inference_confidence": 0.55
+              },
+              "simulated_queue": [
+                {
+                  "step_id": "launch_notes_0",
+                  "action_type": "start_ability",
+                  "params": {
+                    "bundle": "com.ohos.note",
+                    "ability": "MainAbility"
+                  },
+                  "description": "Launch Notes"
+                },
+                {
+                  "step_id": "open_note_1",
+                  "action_type": "click",
+                  "params": {
+                    "x": 252,
+                    "y": 547
+                  },
+                  "description": "Open a note detail"
+                },
+                {
+                  "step_id": "return_2",
+                  "action_type": "back",
+                  "params": {},
+                  "description": "Return to list"
+                }
+              ],
+              "preview_decisions": [
+                {
+                  "action_type": "start_ability",
+                  "params": {
+                    "bundle": "com.ohos.note",
+                    "ability": "MainAbility"
+                  },
+                  "reasoning": "Executing step 1/3: Launch Notes",
+                  "terminal": false
+                },
+                {
+                  "action_type": "click",
+                  "params": {
+                    "x": 252,
+                    "y": 547
+                  },
+                  "reasoning": "Executing step 2/3: Open a note detail",
+                  "terminal": false
+                }
+              ],
+              "preview_finished": false
+            },
+            {
+              "task": "open clock and tap bottom area",
+              "context_summary": {
+                "device_id": "preview-batch-probe-device",
+                "task": "open clock and tap bottom area",
+                "screenshot_path": "",
+                "window_summary": "",
+                "focus_window": "",
+                "line_count_before": 0,
+                "line_count_after": 0,
+                "compression_ratio": 1.0,
+                "screenshot_attached": false,
+                "extras": {}
+              },
+              "inference": {
+                "summary": "Rule-based inference selected Clock from task text.",
+                "app_name_hint": "Clock",
+                "confidence": 0.55,
+                "metadata": {
+                  "mode": "rule_based"
+                }
+              },
+              "adapter": {
+                "adapter": "rule_based",
+                "model": "builtin_rules",
+                "remote": false
+              },
+              "plan": {
+                "task": "open clock and tap bottom area",
+                "app_name": "Clock",
+                "steps": [
+                  {
+                    "step_id": "launch_clock_0",
+                    "description": "Launch Clock",
+                    "action_hint": "start_ability",
+                    "params": {
+                      "bundle": "ohos.samples.etsclock",
+                      "ability": "MainAbility"
+                    }
+                  },
+                  {
+                    "step_id": "tap_center_1",
+                    "description": "Tap clock center",
+                    "action_hint": "click",
+                    "params": {
+                      "x": 360,
+                      "y": 587
+                    }
+                  },
+                  {
+                    "step_id": "tap_bottom_2",
+                    "description": "Tap bottom area",
+                    "action_hint": "click",
+                    "params": {
+                      "x": 372,
+                      "y": 901
+                    }
+                  }
+                ],
+                "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+                "inference_summary": "Rule-based inference selected Clock from task text.",
+                "inference_confidence": 0.55
+              },
+              "simulated_queue": [
+                {
+                  "step_id": "launch_clock_0",
+                  "action_type": "start_ability",
+                  "params": {
+                    "bundle": "ohos.samples.etsclock",
+                    "ability": "MainAbility"
+                  },
+                  "description": "Launch Clock"
+                },
+                {
+                  "step_id": "tap_center_1",
+                  "action_type": "click",
+                  "params": {
+                    "x": 360,
+                    "y": 587
+                  },
+                  "description": "Tap clock center"
+                },
+                {
+                  "step_id": "tap_bottom_2",
+                  "action_type": "click",
+                  "params": {
+                    "x": 372,
+                    "y": 901
+                  },
+                  "description": "Tap bottom area"
+                }
+              ],
+              "preview_decisions": [
+                {
+                  "action_type": "start_ability",
+                  "params": {
+                    "bundle": "ohos.samples.etsclock",
+                    "ability": "MainAbility"
+                  },
+                  "reasoning": "Executing step 1/3: Launch Clock",
+                  "terminal": false
+                },
+                {
+                  "action_type": "click",
+                  "params": {
+                    "x": 360,
+                    "y": 587
+                  },
+                  "reasoning": "Executing step 2/3: Tap clock center",
+                  "terminal": false
+                }
+              ],
+              "preview_finished": false
+            }
+          ]
+        },
+        "agent_regression_matrix_probe": {
+          "ok": true,
+          "device_id": "matrix-export-device",
+          "task_count": 7,
+          "rows": [
+            {
+              "task_id": "settings_brightness",
+              "scene": "system_settings",
+              "description": "Launch settings and open display and brightness",
+              "predicted_app": "Settings",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            },
+            {
+              "task_id": "note_detail",
+              "scene": "notes",
+              "description": "Launch notes, open one note, and go back",
+              "predicted_app": "Notes",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            },
+            {
+              "task_id": "note_launch",
+              "scene": "notes_launch",
+              "description": "Launch notes and return to the previous page",
+              "predicted_app": "Notes",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            },
+            {
+              "task_id": "calculator_compute",
+              "scene": "calculator",
+              "description": "Launch calculator and compute 1+2=3",
+              "predicted_app": "Calculator",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            },
+            {
+              "task_id": "calculator_launch",
+              "scene": "calculator_launch",
+              "description": "Launch calculator and tap the main keypad area",
+              "predicted_app": "Calculator",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            },
+            {
+              "task_id": "clock_launch",
+              "scene": "clock",
+              "description": "Launch clock and interact with the main page",
+              "predicted_app": "Clock",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            },
+            {
+              "task_id": "csdi_agent_ui",
+              "scene": "csdi_agent",
+              "description": "Launch the owned local agent app, interact with its button area, and return",
+              "predicted_app": "CSDI Agent",
+              "first_action": "start_ability",
+              "decision_count": 2,
+              "preview_finished": false
+            }
+          ]
+        },
+        "agent_regression_report_probe": {
+          "ok": true,
+          "report_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_regression_report.md",
+          "preview_lines": [
+            "# Backend Regression Report",
+            "",
+            "This report summarizes the owned server-side regression matrix for canonical OpenHarmony GUI tasks.",
+            "",
+            "- Device ID: `matrix-report-probe-device`",
+            "- Task count: `7`",
+            "",
+            "| Task ID | Scene | Predicted App | First Action | Decision Count | Preview Finished |"
+          ]
+        },
+        "agent_capabilities_probe": {
+          "ok": true,
+          "summary": {
+            "inference_adapter_layer": "implemented",
+            "application_level_inference_api": "implemented",
+            "composite_analysis_api": "implemented",
+            "preview_decision_api": "implemented",
+            "preview_decision_sequence_api": "implemented",
+            "preview_batch_api": "implemented",
+            "scenario_regression_matrix": "implemented",
+            "regression_report_export": "implemented",
+            "regression_report_api": "implemented",
+            "capabilities_api": "implemented",
+            "prompt_builder": "implemented",
+            "task_planner": "implemented",
+            "action_decider": "implemented",
+            "experience_memory": "implemented",
+            "plan_cache": "implemented",
+            "context_optimization": "implemented",
+            "context_optimization_api": "implemented",
+            "run_audit": "implemented",
+            "decision_log": "implemented",
+            "simulated_execution": "implemented",
+            "orchestration": "implemented",
+            "batch_scheduling": "implemented",
+            "metrics_export": "implemented",
+            "http_agent_api": "implemented",
+            "openai_compatible_adapter": "implemented",
+            "sample_model_service": "implemented",
+            "enqueue_to_device_queue": "implemented",
+            "cli_submission_entry": "implemented"
+          },
+          "automated_test_status": "passed (19 tests)",
+          "backend_modules": [
+            "backend/inference.py",
+            "backend/prompt_builder.py",
+            "backend/planner.py",
+            "backend/decider.py",
+            "backend/memory.py",
+            "backend/plan_cache.py",
+            "backend/context_builder.py",
+            "backend/run_audit.py",
+            "backend/decision_log.py",
+            "backend/simulated_runner.py",
+            "backend/strategy.py",
+            "backend/agent_pipeline.py",
+            "backend/orchestrator.py",
+            "backend/metrics.py",
+            "backend/agent_server.py",
+            "backend/sample_model_service.py",
+            "backend/agent_cli.py",
+            "backend/regression_report_export.py"
+          ]
+        },
+        "agent_prompt_preview_probe": {
+          "ok": true,
+          "task": "open settings and enter display and brightness",
+          "prompt": {
+            "system_prompt": "You are an OpenHarmony GUI-Agent planner. Infer the target app and the next GUI action sequence from the user task and UI context. Return compact structured JSON.",
+            "user_prompt": "Task: open settings and enter display and brightness\nScreenshot: mock://screen.png\nWindow dump: Focus window: SettingsMainAbility\nExtras: {'probe': 'prompt_preview'}",
+            "metadata": {
+              "task": "open settings and enter display and brightness",
+              "has_screenshot": true,
+              "has_window_dump": true
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          }
+        },
+        "agent_routes_probe": {
+          "ok": true,
+          "routes": [
+            "/healthz",
+            "/api/v1/agent/action",
+            "/api/v1/agent/devices",
+            "/api/v1/agent/reports",
+            "/api/v1/agent/runs",
+            "/api/v1/agent/audits",
+            "/api/v1/agent/orchestrations",
+            "/api/v1/agent/metrics",
+            "/api/v1/agent/model/info",
+            "/api/v1/agent/capabilities",
+            "/api/v1/agent/prompt_preview",
+            "/api/v1/agent/infer",
+            "/api/v1/agent/context/optimize",
+            "/api/v1/agent/analyze",
+            "/api/v1/agent/preview",
+            "/api/v1/agent/preview_sequence",
+            "/api/v1/agent/preview_batch",
+            "/api/v1/agent/regression_matrix",
+            "/api/v1/agent/regression_report",
+            "/api/v1/agent/run/simulate",
+            "/api/v1/agent/run/start",
+            "/api/v1/agent/run/decide",
+            "/api/v1/agent/run/finish",
+            "/api/v1/agent/orchestrate/start",
+            "/api/v1/agent/orchestrate/batch",
+            "/api/v1/agent/orchestrate/decide",
+            "/api/v1/agent/orchestrate/finish",
+            "/api/v1/agent/orchestrate/enqueue"
+          ]
+        },
+        "agent_routes_catalog_probe": {
+          "ok": true,
+          "catalog_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_api_catalog.md",
+          "preview_lines": [
+            "# Backend API Catalog",
+            "",
+            "This document lists the owned server-side HTTP endpoints exposed by `CSDI_HW/backend/agent_server.py`.",
+            "",
+            "| Route |",
+            "| --- |",
+            "| `/healthz` |",
+            "| `/api/v1/agent/action` |"
+          ]
+        },
+        "agent_routes_spec_probe": {
+          "ok": true,
+          "spec_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_api_spec.json",
+          "route_count": 28
+        },
+        "agent_tasks_probe": {
+          "ok": true,
+          "task_count": 7,
+          "tasks": [
+            {
+              "id": "settings_brightness",
+              "scene": "system_settings",
+              "description": "Launch settings and open display and brightness",
+              "steps": [
+                {
+                  "name": "stop_settings",
+                  "type": "stop_app",
+                  "bundle": "com.ohos.settings",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_settings",
+                  "type": "start_ability",
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility",
+                  "sleep": 3
+                },
+                {
+                  "name": "open_display_brightness",
+                  "type": "click",
+                  "x": 349,
+                  "y": 588,
+                  "sleep": 2
+                },
+                {
+                  "name": "back_to_settings",
+                  "type": "back",
+                  "sleep": 2
+                }
+              ]
+            },
+            {
+              "id": "note_detail",
+              "scene": "notes",
+              "description": "Launch notes, open one note, and go back",
+              "steps": [
+                {
+                  "name": "stop_notes",
+                  "type": "stop_app",
+                  "bundle": "com.ohos.note",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_notes",
+                  "type": "start_ability",
+                  "bundle": "com.ohos.note",
+                  "ability": "MainAbility",
+                  "sleep": 2
+                },
+                {
+                  "name": "open_note",
+                  "type": "click",
+                  "x": 252,
+                  "y": 547,
+                  "sleep": 1
+                },
+                {
+                  "name": "back_to_list",
+                  "type": "back",
+                  "sleep": 1
+                }
+              ]
+            },
+            {
+              "id": "note_launch",
+              "scene": "notes_launch",
+              "description": "Launch notes and return to the previous page",
+              "steps": [
+                {
+                  "name": "stop_notes",
+                  "type": "stop_app",
+                  "bundle": "com.ohos.note",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_notes",
+                  "type": "start_ability",
+                  "bundle": "com.ohos.note",
+                  "ability": "MainAbility",
+                  "sleep": 2
+                },
+                {
+                  "name": "tap_center",
+                  "type": "click",
+                  "x": 360,
+                  "y": 640,
+                  "sleep": 1
+                },
+                {
+                  "name": "back",
+                  "type": "back",
+                  "sleep": 1
+                }
+              ]
+            },
+            {
+              "id": "calculator_compute",
+              "scene": "calculator",
+              "description": "Launch calculator and compute 1+2=3",
+              "steps": [
+                {
+                  "name": "stop_calculator",
+                  "type": "stop_app",
+                  "bundle": "ohos.samples.distributedcalc",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_calculator",
+                  "type": "start_ability",
+                  "bundle": "ohos.samples.distributedcalc",
+                  "ability": "MainAbility",
+                  "sleep": 2
+                },
+                {
+                  "name": "tap_one",
+                  "type": "click",
+                  "x": 79,
+                  "y": 919,
+                  "sleep": 1
+                },
+                {
+                  "name": "tap_plus",
+                  "type": "click",
+                  "x": 498,
+                  "y": 1110,
+                  "sleep": 1
+                },
+                {
+                  "name": "tap_two",
+                  "type": "click",
+                  "x": 214,
+                  "y": 919,
+                  "sleep": 1
+                },
+                {
+                  "name": "tap_equal",
+                  "type": "click",
+                  "x": 640,
+                  "y": 966,
+                  "sleep": 1
+                }
+              ]
+            },
+            {
+              "id": "calculator_launch",
+              "scene": "calculator_launch",
+              "description": "Launch calculator and tap the main keypad area",
+              "steps": [
+                {
+                  "name": "stop_calculator",
+                  "type": "stop_app",
+                  "bundle": "ohos.samples.distributedcalc",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_calculator",
+                  "type": "start_ability",
+                  "bundle": "ohos.samples.distributedcalc",
+                  "ability": "MainAbility",
+                  "sleep": 2
+                },
+                {
+                  "name": "tap_one",
+                  "type": "click",
+                  "x": 79,
+                  "y": 919,
+                  "sleep": 1
+                },
+                {
+                  "name": "back",
+                  "type": "back",
+                  "sleep": 1
+                }
+              ]
+            },
+            {
+              "id": "clock_launch",
+              "scene": "clock",
+              "description": "Launch clock and interact with the main page",
+              "steps": [
+                {
+                  "name": "stop_clock",
+                  "type": "stop_app",
+                  "bundle": "ohos.samples.etsclock",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_clock",
+                  "type": "start_ability",
+                  "bundle": "ohos.samples.etsclock",
+                  "ability": "MainAbility",
+                  "sleep": 2
+                },
+                {
+                  "name": "tap_center",
+                  "type": "click",
+                  "x": 360,
+                  "y": 587,
+                  "sleep": 1
+                },
+                {
+                  "name": "tap_bottom",
+                  "type": "click",
+                  "x": 372,
+                  "y": 901,
+                  "sleep": 1
+                }
+              ]
+            },
+            {
+              "id": "csdi_agent_ui",
+              "scene": "csdi_agent",
+              "description": "Launch the owned local agent app, interact with its button area, and return",
+              "steps": [
+                {
+                  "name": "stop_csdi_agent",
+                  "type": "stop_app",
+                  "bundle": "com.example.csdi_hw",
+                  "sleep": 1
+                },
+                {
+                  "name": "start_csdi_agent",
+                  "type": "start_ability",
+                  "bundle": "com.example.csdi_hw",
+                  "ability": "EntryAbility",
+                  "sleep": 2
+                },
+                {
+                  "name": "tap_stop_button_area",
+                  "type": "click",
+                  "x": 456,
+                  "y": 543,
+                  "sleep": 1
+                },
+                {
+                  "name": "back",
+                  "type": "back",
+                  "sleep": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "unit_test_command": "python -m unittest CSDI_HW.backend.test_agent_backend",
+      "unit_test_status": "passed",
+      "summary": {
+        "inference_layer": "implemented",
+        "prompt_preview_api": "implemented",
+        "routes_catalog_api": "implemented",
+        "routes_catalog_export": "implemented",
+        "routes_spec_export": "implemented",
+        "task_registry_api": "implemented",
+        "planning_layer": "implemented",
+        "decision_layer": "implemented",
+        "memory_layer": "implemented",
+        "context_optimization": "implemented",
+        "application_level_inference_api": "implemented",
+        "composite_analysis_api": "implemented",
+        "preview_decision_api": "implemented",
+        "preview_decision_sequence_api": "implemented",
+        "preview_batch_api": "implemented",
+        "scenario_regression_matrix": "implemented",
+        "regression_report_export": "implemented",
+        "regression_report_api": "implemented",
+        "capabilities_api": "implemented",
+        "audit_and_metrics": "implemented",
+        "orchestration": "implemented",
+        "http_agent_api": "implemented"
+      }
+    },
+    "agent_enqueue_probe": {
+      "register": {
+        "ok": true,
+        "device_id": "enqueue-device"
+      },
+      "enqueue": {
+        "ok": true,
+        "orchestration_id": "ba8df5db-2e82-463c-963d-88ebe1eaa784",
+        "queued_action_ids": [
+          "0acfc5f7-ffa1-4612-bfb5-ad704fe0e04d",
+          "d585d75d-01c9-4dc1-b7cf-6150b4d075b4"
+        ],
+        "actions": [
+          {
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            },
+            "reasoning": "Reused first cached action from experience memory trace agent-server-probe-trace.",
+            "terminal": false
+          },
+          {
+            "action_type": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            },
+            "reasoning": "Executing step 1/3: Launch Settings",
+            "terminal": false
+          }
+        ]
+      },
+      "next_action": {
+        "actionId": "0acfc5f7-ffa1-4612-bfb5-ad704fe0e04d",
+        "actionType": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        }
+      },
+      "orchestrations": {
+        "orchestrations": {
+          "ba8df5db-2e82-463c-963d-88ebe1eaa784": {
+            "device_id": "enqueue-device",
+            "task": "打开设置并进入显示与亮度",
+            "run_id": "fe11c047-c32f-4b33-aad0-f20763b61e8b",
+            "queued_actions": [
+              {
+                "action_type": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                },
+                "reasoning": "Reused first cached action from experience memory trace agent-server-probe-trace.",
+                "terminal": false
+              },
+              {
+                "action_type": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                },
+                "reasoning": "Executing step 1/3: Launch Settings",
+                "terminal": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sample_model_service_probe": {
+      "run_id": "1b4ec607-4254-4d51-a81e-fd08e0c68e65",
+      "plan": {
+        "task": "打开设置并进入显示与亮度",
+        "app_name": "Settings",
+        "steps": [
+          {
+            "step_id": "launch_settings_0",
+            "description": "Launch Settings",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            }
+          },
+          {
+            "step_id": "open_display_1",
+            "description": "Open display and brightness",
+            "action_hint": "click",
+            "params": {
+              "x": 349,
+              "y": 588
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to previous page",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'sample_model_service'}",
+        "inference_summary": "Local sample model selected Settings and suggested a 3-step flow.",
+        "inference_confidence": 0.92
+      }
+    },
+    "agent_inference_probe": {
+      "ok": true,
+      "task": "打开设置并进入显示与亮度",
+      "context_summary": {
+        "device_id": "probe-device",
+        "task": "打开设置并进入显示与亮度",
+        "screenshot_path": "",
+        "window_summary": "Focus window: SettingsMainAbility",
+        "extras": {
+          "probe": "agent_inference"
+        }
+      },
+      "inference": {
+        "summary": "Rule-based inference selected Settings from task text.",
+        "app_name_hint": "Settings",
+        "confidence": 0.55,
+        "metadata": {
+          "mode": "rule_based"
+        }
+      },
+      "adapter": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      }
+    },
+    "context_optimization_probe": {
+      "ok": true,
+      "context_summary": {
+        "device_id": "context-probe-device",
+        "task": "打开设置并进入显示与亮度",
+        "screenshot_path": "mock://screen.png",
+        "window_summary": "WindowName DisplayId Pid WinId Type Mode | settings0 0 1234 65 1 1 | SystemUi_StatusBar 0 981 6 2108 102 | Focus window: 65 | Node line 1 | Node line 2 | Node line 3 | Node line 4 | Node line 5 | Node line 6 | Node line 7 | Node line 8",
+        "focus_window": "Focus window: 65",
+        "line_count_before": 13,
+        "line_count_after": 12,
+        "compression_ratio": 0.923,
+        "screenshot_attached": true,
+        "extras": {
+          "network": "cloud-assisted",
+          "probe": "context_optimization"
+        }
+      },
+      "adapter": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      }
+    },
+    "agent_analysis_probe": {
+      "ok": true,
+      "task": "打开时钟并点击底部区域",
+      "context_summary": {
+        "device_id": "analysis-probe-device",
+        "task": "打开时钟并点击底部区域",
+        "screenshot_path": "mock://clock.png",
+        "window_summary": "WindowName DisplayId Pid WinId Type Mode | clock0 0 1234 65 1 1 | Focus window: 65",
+        "focus_window": "Focus window: 65",
+        "line_count_before": 3,
+        "line_count_after": 3,
+        "compression_ratio": 1.0,
+        "screenshot_attached": true,
+        "extras": {
+          "probe": "analysis_flow"
+        }
+      },
+      "inference": {
+        "summary": "Rule-based inference selected Clock from task text.",
+        "app_name_hint": "Clock",
+        "confidence": 0.55,
+        "metadata": {
+          "mode": "rule_based"
+        }
+      },
+      "adapter": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      },
+      "plan": {
+        "task": "打开时钟并点击底部区域",
+        "app_name": "Clock",
+        "steps": [
+          {
+            "step_id": "launch_clock_0",
+            "description": "Launch Clock",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "ohos.samples.etsclock",
+              "ability": "MainAbility"
+            }
+          },
+          {
+            "step_id": "tap_center_1",
+            "description": "Tap clock center",
+            "action_hint": "click",
+            "params": {
+              "x": 360,
+              "y": 587
+            }
+          },
+          {
+            "step_id": "tap_bottom_2",
+            "description": "Tap bottom area",
+            "action_hint": "click",
+            "params": {
+              "x": 372,
+              "y": 901
+            }
+          }
+        ],
+        "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+        "inference_summary": "Rule-based inference selected Clock from task text.",
+        "inference_confidence": 0.55
+      },
+      "simulated_queue": [
+        {
+          "step_id": "launch_clock_0",
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "ohos.samples.etsclock",
+            "ability": "MainAbility"
+          },
+          "description": "Launch Clock"
+        },
+        {
+          "step_id": "tap_center_1",
+          "action_type": "click",
+          "params": {
+            "x": 360,
+            "y": 587
+          },
+          "description": "Tap clock center"
+        },
+        {
+          "step_id": "tap_bottom_2",
+          "action_type": "click",
+          "params": {
+            "x": 372,
+            "y": 901
+          },
+          "description": "Tap bottom area"
+        }
+      ]
+    },
+    "agent_preview_probe": {
+      "ok": true,
+      "task": "open settings and enter display and brightness",
+      "context_summary": {
+        "device_id": "preview-probe-device",
+        "task": "open settings and enter display and brightness",
+        "screenshot_path": "mock://settings.png",
+        "window_summary": "WindowName DisplayId Pid WinId Type Mode | settings0 0 1234 65 1 1 | Focus window: 65",
+        "focus_window": "Focus window: 65",
+        "line_count_before": 3,
+        "line_count_after": 3,
+        "compression_ratio": 1.0,
+        "screenshot_attached": true,
+        "extras": {
+          "probe": "preview_flow"
+        }
+      },
+      "inference": {
+        "summary": "Rule-based inference selected Settings from task text.",
+        "app_name_hint": "Settings",
+        "confidence": 0.55,
+        "metadata": {
+          "mode": "rule_based"
+        }
+      },
+      "adapter": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      },
+      "plan": {
+        "task": "open settings and enter display and brightness",
+        "app_name": "Settings",
+        "steps": [
+          {
+            "step_id": "launch_settings_0",
+            "description": "Launch Settings",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            }
+          },
+          {
+            "step_id": "open_display_1",
+            "description": "Open display and brightness",
+            "action_hint": "click",
+            "params": {
+              "x": 349,
+              "y": 588
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to previous page",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+        "inference_summary": "Rule-based inference selected Settings from task text.",
+        "inference_confidence": 0.55
+      },
+      "simulated_queue": [
+        {
+          "step_id": "launch_settings_0",
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "com.ohos.settings",
+            "ability": "com.ohos.settings.MainAbility"
+          },
+          "description": "Launch Settings"
+        },
+        {
+          "step_id": "open_display_1",
+          "action_type": "click",
+          "params": {
+            "x": 349,
+            "y": 588
+          },
+          "description": "Open display and brightness"
+        },
+        {
+          "step_id": "return_2",
+          "action_type": "back",
+          "params": {},
+          "description": "Return to previous page"
+        }
+      ],
+      "preview_decision": {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Executing step 1/3: Launch Settings",
+        "terminal": false
+      }
+    },
+    "agent_preview_sequence_probe": {
+      "ok": true,
+      "task": "open clock and tap bottom area",
+      "context_summary": {
+        "device_id": "preview-sequence-probe-device",
+        "task": "open clock and tap bottom area",
+        "screenshot_path": "mock://clock.png",
+        "window_summary": "WindowName DisplayId Pid WinId Type Mode | clock0 0 1234 65 1 1 | Focus window: 65",
+        "focus_window": "Focus window: 65",
+        "line_count_before": 3,
+        "line_count_after": 3,
+        "compression_ratio": 1.0,
+        "screenshot_attached": true,
+        "extras": {
+          "probe": "preview_sequence_flow"
+        }
+      },
+      "inference": {
+        "summary": "Rule-based inference selected Clock from task text.",
+        "app_name_hint": "Clock",
+        "confidence": 0.55,
+        "metadata": {
+          "mode": "rule_based"
+        }
+      },
+      "adapter": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      },
+      "plan": {
+        "task": "open clock and tap bottom area",
+        "app_name": "Clock",
+        "steps": [
+          {
+            "step_id": "launch_clock_0",
+            "description": "Launch Clock",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "ohos.samples.etsclock",
+              "ability": "MainAbility"
+            }
+          },
+          {
+            "step_id": "tap_center_1",
+            "description": "Tap clock center",
+            "action_hint": "click",
+            "params": {
+              "x": 360,
+              "y": 587
+            }
+          },
+          {
+            "step_id": "tap_bottom_2",
+            "description": "Tap bottom area",
+            "action_hint": "click",
+            "params": {
+              "x": 372,
+              "y": 901
+            }
+          }
+        ],
+        "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+        "inference_summary": "Rule-based inference selected Clock from task text.",
+        "inference_confidence": 0.55
+      },
+      "simulated_queue": [
+        {
+          "step_id": "launch_clock_0",
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "ohos.samples.etsclock",
+            "ability": "MainAbility"
+          },
+          "description": "Launch Clock"
+        },
+        {
+          "step_id": "tap_center_1",
+          "action_type": "click",
+          "params": {
+            "x": 360,
+            "y": 587
+          },
+          "description": "Tap clock center"
+        },
+        {
+          "step_id": "tap_bottom_2",
+          "action_type": "click",
+          "params": {
+            "x": 372,
+            "y": 901
+          },
+          "description": "Tap bottom area"
+        }
+      ],
+      "preview_decisions": [
+        {
+          "action_type": "start_ability",
+          "params": {
+            "bundle": "ohos.samples.etsclock",
+            "ability": "MainAbility"
+          },
+          "reasoning": "Executing step 1/3: Launch Clock",
+          "terminal": false
+        },
+        {
+          "action_type": "click",
+          "params": {
+            "x": 360,
+            "y": 587
+          },
+          "reasoning": "Executing step 2/3: Tap clock center",
+          "terminal": false
+        },
+        {
+          "action_type": "click",
+          "params": {
+            "x": 372,
+            "y": 901
+          },
+          "reasoning": "Executing step 3/3: Tap bottom area",
+          "terminal": false
+        }
+      ],
+      "preview_finished": true
+    },
+    "agent_preview_batch_probe": {
+      "ok": true,
+      "device_id": "preview-batch-probe-device",
+      "count": 3,
+      "results": [
+        {
+          "task": "open settings and enter display and brightness",
+          "context_summary": {
+            "device_id": "preview-batch-probe-device",
+            "task": "open settings and enter display and brightness",
+            "screenshot_path": "",
+            "window_summary": "",
+            "focus_window": "",
+            "line_count_before": 0,
+            "line_count_after": 0,
+            "compression_ratio": 1.0,
+            "screenshot_attached": false,
+            "extras": {}
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Settings from task text.",
+            "app_name_hint": "Settings",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          },
+          "plan": {
+            "task": "open settings and enter display and brightness",
+            "app_name": "Settings",
+            "steps": [
+              {
+                "step_id": "launch_settings_0",
+                "description": "Launch Settings",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.settings",
+                  "ability": "com.ohos.settings.MainAbility"
+                }
+              },
+              {
+                "step_id": "open_display_1",
+                "description": "Open display and brightness",
+                "action_hint": "click",
+                "params": {
+                  "x": 349,
+                  "y": 588
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to previous page",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Settings from task text.",
+            "inference_confidence": 0.55
+          },
+          "simulated_queue": [
+            {
+              "step_id": "launch_settings_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "description": "Launch Settings"
+            },
+            {
+              "step_id": "open_display_1",
+              "action_type": "click",
+              "params": {
+                "x": 349,
+                "y": 588
+              },
+              "description": "Open display and brightness"
+            },
+            {
+              "step_id": "return_2",
+              "action_type": "back",
+              "params": {},
+              "description": "Return to previous page"
+            }
+          ],
+          "preview_decisions": [
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.settings",
+                "ability": "com.ohos.settings.MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Settings",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 349,
+                "y": 588
+              },
+              "reasoning": "Executing step 2/3: Open display and brightness",
+              "terminal": false
+            }
+          ],
+          "preview_finished": false
+        },
+        {
+          "task": "open notes and inspect one note",
+          "context_summary": {
+            "device_id": "preview-batch-probe-device",
+            "task": "open notes and inspect one note",
+            "screenshot_path": "",
+            "window_summary": "",
+            "focus_window": "",
+            "line_count_before": 0,
+            "line_count_after": 0,
+            "compression_ratio": 1.0,
+            "screenshot_attached": false,
+            "extras": {}
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Notes from task text.",
+            "app_name_hint": "Notes",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          },
+          "plan": {
+            "task": "open notes and inspect one note",
+            "app_name": "Notes",
+            "steps": [
+              {
+                "step_id": "launch_notes_0",
+                "description": "Launch Notes",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "com.ohos.note",
+                  "ability": "MainAbility"
+                }
+              },
+              {
+                "step_id": "open_note_1",
+                "description": "Open a note detail",
+                "action_hint": "click",
+                "params": {
+                  "x": 252,
+                  "y": 547
+                }
+              },
+              {
+                "step_id": "return_2",
+                "description": "Return to list",
+                "action_hint": "back",
+                "params": {}
+              }
+            ],
+            "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Notes from task text.",
+            "inference_confidence": 0.55
+          },
+          "simulated_queue": [
+            {
+              "step_id": "launch_notes_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.note",
+                "ability": "MainAbility"
+              },
+              "description": "Launch Notes"
+            },
+            {
+              "step_id": "open_note_1",
+              "action_type": "click",
+              "params": {
+                "x": 252,
+                "y": 547
+              },
+              "description": "Open a note detail"
+            },
+            {
+              "step_id": "return_2",
+              "action_type": "back",
+              "params": {},
+              "description": "Return to list"
+            }
+          ],
+          "preview_decisions": [
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "com.ohos.note",
+                "ability": "MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Notes",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 252,
+                "y": 547
+              },
+              "reasoning": "Executing step 2/3: Open a note detail",
+              "terminal": false
+            }
+          ],
+          "preview_finished": false
+        },
+        {
+          "task": "open clock and tap bottom area",
+          "context_summary": {
+            "device_id": "preview-batch-probe-device",
+            "task": "open clock and tap bottom area",
+            "screenshot_path": "",
+            "window_summary": "",
+            "focus_window": "",
+            "line_count_before": 0,
+            "line_count_after": 0,
+            "compression_ratio": 1.0,
+            "screenshot_attached": false,
+            "extras": {}
+          },
+          "inference": {
+            "summary": "Rule-based inference selected Clock from task text.",
+            "app_name_hint": "Clock",
+            "confidence": 0.55,
+            "metadata": {
+              "mode": "rule_based"
+            }
+          },
+          "adapter": {
+            "adapter": "rule_based",
+            "model": "builtin_rules",
+            "remote": false
+          },
+          "plan": {
+            "task": "open clock and tap bottom area",
+            "app_name": "Clock",
+            "steps": [
+              {
+                "step_id": "launch_clock_0",
+                "description": "Launch Clock",
+                "action_hint": "start_ability",
+                "params": {
+                  "bundle": "ohos.samples.etsclock",
+                  "ability": "MainAbility"
+                }
+              },
+              {
+                "step_id": "tap_center_1",
+                "description": "Tap clock center",
+                "action_hint": "click",
+                "params": {
+                  "x": 360,
+                  "y": 587
+                }
+              },
+              {
+                "step_id": "tap_bottom_2",
+                "description": "Tap bottom area",
+                "action_hint": "click",
+                "params": {
+                  "x": 372,
+                  "y": 901
+                }
+              }
+            ],
+            "reasoning": "Rule-based planner selected Clock template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+            "inference_summary": "Rule-based inference selected Clock from task text.",
+            "inference_confidence": 0.55
+          },
+          "simulated_queue": [
+            {
+              "step_id": "launch_clock_0",
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "ohos.samples.etsclock",
+                "ability": "MainAbility"
+              },
+              "description": "Launch Clock"
+            },
+            {
+              "step_id": "tap_center_1",
+              "action_type": "click",
+              "params": {
+                "x": 360,
+                "y": 587
+              },
+              "description": "Tap clock center"
+            },
+            {
+              "step_id": "tap_bottom_2",
+              "action_type": "click",
+              "params": {
+                "x": 372,
+                "y": 901
+              },
+              "description": "Tap bottom area"
+            }
+          ],
+          "preview_decisions": [
+            {
+              "action_type": "start_ability",
+              "params": {
+                "bundle": "ohos.samples.etsclock",
+                "ability": "MainAbility"
+              },
+              "reasoning": "Executing step 1/3: Launch Clock",
+              "terminal": false
+            },
+            {
+              "action_type": "click",
+              "params": {
+                "x": 360,
+                "y": 587
+              },
+              "reasoning": "Executing step 2/3: Tap clock center",
+              "terminal": false
+            }
+          ],
+          "preview_finished": false
+        }
+      ]
+    },
+    "agent_regression_matrix_probe": {
+      "ok": true,
+      "device_id": "matrix-export-device",
+      "task_count": 7,
+      "rows": [
+        {
+          "task_id": "settings_brightness",
+          "scene": "system_settings",
+          "description": "Launch settings and open display and brightness",
+          "predicted_app": "Settings",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        },
+        {
+          "task_id": "note_detail",
+          "scene": "notes",
+          "description": "Launch notes, open one note, and go back",
+          "predicted_app": "Notes",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        },
+        {
+          "task_id": "note_launch",
+          "scene": "notes_launch",
+          "description": "Launch notes and return to the previous page",
+          "predicted_app": "Notes",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        },
+        {
+          "task_id": "calculator_compute",
+          "scene": "calculator",
+          "description": "Launch calculator and compute 1+2=3",
+          "predicted_app": "Calculator",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        },
+        {
+          "task_id": "calculator_launch",
+          "scene": "calculator_launch",
+          "description": "Launch calculator and tap the main keypad area",
+          "predicted_app": "Calculator",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        },
+        {
+          "task_id": "clock_launch",
+          "scene": "clock",
+          "description": "Launch clock and interact with the main page",
+          "predicted_app": "Clock",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        },
+        {
+          "task_id": "csdi_agent_ui",
+          "scene": "csdi_agent",
+          "description": "Launch the owned local agent app, interact with its button area, and return",
+          "predicted_app": "CSDI Agent",
+          "first_action": "start_ability",
+          "decision_count": 2,
+          "preview_finished": false
+        }
+      ]
+    },
+    "agent_regression_report_probe": {
+      "ok": true,
+      "report_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_regression_report.md",
+      "preview_lines": [
+        "# Backend Regression Report",
+        "",
+        "This report summarizes the owned server-side regression matrix for canonical OpenHarmony GUI tasks.",
+        "",
+        "- Device ID: `matrix-report-probe-device`",
+        "- Task count: `7`",
+        "",
+        "| Task ID | Scene | Predicted App | First Action | Decision Count | Preview Finished |"
+      ]
+    },
+    "agent_capabilities_probe": {
+      "ok": true,
+      "summary": {
+        "inference_adapter_layer": "implemented",
+        "application_level_inference_api": "implemented",
+        "composite_analysis_api": "implemented",
+        "preview_decision_api": "implemented",
+        "preview_decision_sequence_api": "implemented",
+        "preview_batch_api": "implemented",
+        "scenario_regression_matrix": "implemented",
+        "regression_report_export": "implemented",
+        "regression_report_api": "implemented",
+        "capabilities_api": "implemented",
+        "prompt_builder": "implemented",
+        "task_planner": "implemented",
+        "action_decider": "implemented",
+        "experience_memory": "implemented",
+        "plan_cache": "implemented",
+        "context_optimization": "implemented",
+        "context_optimization_api": "implemented",
+        "run_audit": "implemented",
+        "decision_log": "implemented",
+        "simulated_execution": "implemented",
+        "orchestration": "implemented",
+        "batch_scheduling": "implemented",
+        "metrics_export": "implemented",
+        "http_agent_api": "implemented",
+        "openai_compatible_adapter": "implemented",
+        "sample_model_service": "implemented",
+        "enqueue_to_device_queue": "implemented",
+        "cli_submission_entry": "implemented"
+      },
+      "automated_test_status": "passed (19 tests)",
+      "backend_modules": [
+        "backend/inference.py",
+        "backend/prompt_builder.py",
+        "backend/planner.py",
+        "backend/decider.py",
+        "backend/memory.py",
+        "backend/plan_cache.py",
+        "backend/context_builder.py",
+        "backend/run_audit.py",
+        "backend/decision_log.py",
+        "backend/simulated_runner.py",
+        "backend/strategy.py",
+        "backend/agent_pipeline.py",
+        "backend/orchestrator.py",
+        "backend/metrics.py",
+        "backend/agent_server.py",
+        "backend/sample_model_service.py",
+        "backend/agent_cli.py",
+        "backend/regression_report_export.py"
+      ]
+    },
+    "agent_prompt_preview_probe": {
+      "ok": true,
+      "task": "open settings and enter display and brightness",
+      "prompt": {
+        "system_prompt": "You are an OpenHarmony GUI-Agent planner. Infer the target app and the next GUI action sequence from the user task and UI context. Return compact structured JSON.",
+        "user_prompt": "Task: open settings and enter display and brightness\nScreenshot: mock://screen.png\nWindow dump: Focus window: SettingsMainAbility\nExtras: {'probe': 'prompt_preview'}",
+        "metadata": {
+          "task": "open settings and enter display and brightness",
+          "has_screenshot": true,
+          "has_window_dump": true
+        }
+      },
+      "adapter": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      }
+    },
+    "agent_routes_probe": {
+      "ok": true,
+      "routes": [
+        "/healthz",
+        "/api/v1/agent/action",
+        "/api/v1/agent/devices",
+        "/api/v1/agent/reports",
+        "/api/v1/agent/runs",
+        "/api/v1/agent/audits",
+        "/api/v1/agent/orchestrations",
+        "/api/v1/agent/metrics",
+        "/api/v1/agent/model/info",
+        "/api/v1/agent/capabilities",
+        "/api/v1/agent/prompt_preview",
+        "/api/v1/agent/infer",
+        "/api/v1/agent/context/optimize",
+        "/api/v1/agent/analyze",
+        "/api/v1/agent/preview",
+        "/api/v1/agent/preview_sequence",
+        "/api/v1/agent/preview_batch",
+        "/api/v1/agent/regression_matrix",
+        "/api/v1/agent/regression_report",
+        "/api/v1/agent/run/simulate",
+        "/api/v1/agent/run/start",
+        "/api/v1/agent/run/decide",
+        "/api/v1/agent/run/finish",
+        "/api/v1/agent/orchestrate/start",
+        "/api/v1/agent/orchestrate/batch",
+        "/api/v1/agent/orchestrate/decide",
+        "/api/v1/agent/orchestrate/finish",
+        "/api/v1/agent/orchestrate/enqueue"
+      ]
+    },
+    "agent_routes_catalog_probe": {
+      "ok": true,
+      "catalog_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_api_catalog.md",
+      "preview_lines": [
+        "# Backend API Catalog",
+        "",
+        "This document lists the owned server-side HTTP endpoints exposed by `CSDI_HW/backend/agent_server.py`.",
+        "",
+        "| Route |",
+        "| --- |",
+        "| `/healthz` |",
+        "| `/api/v1/agent/action` |"
+      ]
+    },
+    "agent_routes_spec_probe": {
+      "ok": true,
+      "spec_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_api_spec.json",
+      "route_count": 28
+    },
+    "agent_tasks_probe": {
+      "ok": true,
+      "task_count": 7,
+      "tasks": [
+        {
+          "id": "settings_brightness",
+          "scene": "system_settings",
+          "description": "Launch settings and open display and brightness",
+          "steps": [
+            {
+              "name": "stop_settings",
+              "type": "stop_app",
+              "bundle": "com.ohos.settings",
+              "sleep": 1
+            },
+            {
+              "name": "start_settings",
+              "type": "start_ability",
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility",
+              "sleep": 3
+            },
+            {
+              "name": "open_display_brightness",
+              "type": "click",
+              "x": 349,
+              "y": 588,
+              "sleep": 2
+            },
+            {
+              "name": "back_to_settings",
+              "type": "back",
+              "sleep": 2
+            }
+          ]
+        },
+        {
+          "id": "note_detail",
+          "scene": "notes",
+          "description": "Launch notes, open one note, and go back",
+          "steps": [
+            {
+              "name": "stop_notes",
+              "type": "stop_app",
+              "bundle": "com.ohos.note",
+              "sleep": 1
+            },
+            {
+              "name": "start_notes",
+              "type": "start_ability",
+              "bundle": "com.ohos.note",
+              "ability": "MainAbility",
+              "sleep": 2
+            },
+            {
+              "name": "open_note",
+              "type": "click",
+              "x": 252,
+              "y": 547,
+              "sleep": 1
+            },
+            {
+              "name": "back_to_list",
+              "type": "back",
+              "sleep": 1
+            }
+          ]
+        },
+        {
+          "id": "note_launch",
+          "scene": "notes_launch",
+          "description": "Launch notes and return to the previous page",
+          "steps": [
+            {
+              "name": "stop_notes",
+              "type": "stop_app",
+              "bundle": "com.ohos.note",
+              "sleep": 1
+            },
+            {
+              "name": "start_notes",
+              "type": "start_ability",
+              "bundle": "com.ohos.note",
+              "ability": "MainAbility",
+              "sleep": 2
+            },
+            {
+              "name": "tap_center",
+              "type": "click",
+              "x": 360,
+              "y": 640,
+              "sleep": 1
+            },
+            {
+              "name": "back",
+              "type": "back",
+              "sleep": 1
+            }
+          ]
+        },
+        {
+          "id": "calculator_compute",
+          "scene": "calculator",
+          "description": "Launch calculator and compute 1+2=3",
+          "steps": [
+            {
+              "name": "stop_calculator",
+              "type": "stop_app",
+              "bundle": "ohos.samples.distributedcalc",
+              "sleep": 1
+            },
+            {
+              "name": "start_calculator",
+              "type": "start_ability",
+              "bundle": "ohos.samples.distributedcalc",
+              "ability": "MainAbility",
+              "sleep": 2
+            },
+            {
+              "name": "tap_one",
+              "type": "click",
+              "x": 79,
+              "y": 919,
+              "sleep": 1
+            },
+            {
+              "name": "tap_plus",
+              "type": "click",
+              "x": 498,
+              "y": 1110,
+              "sleep": 1
+            },
+            {
+              "name": "tap_two",
+              "type": "click",
+              "x": 214,
+              "y": 919,
+              "sleep": 1
+            },
+            {
+              "name": "tap_equal",
+              "type": "click",
+              "x": 640,
+              "y": 966,
+              "sleep": 1
+            }
+          ]
+        },
+        {
+          "id": "calculator_launch",
+          "scene": "calculator_launch",
+          "description": "Launch calculator and tap the main keypad area",
+          "steps": [
+            {
+              "name": "stop_calculator",
+              "type": "stop_app",
+              "bundle": "ohos.samples.distributedcalc",
+              "sleep": 1
+            },
+            {
+              "name": "start_calculator",
+              "type": "start_ability",
+              "bundle": "ohos.samples.distributedcalc",
+              "ability": "MainAbility",
+              "sleep": 2
+            },
+            {
+              "name": "tap_one",
+              "type": "click",
+              "x": 79,
+              "y": 919,
+              "sleep": 1
+            },
+            {
+              "name": "back",
+              "type": "back",
+              "sleep": 1
+            }
+          ]
+        },
+        {
+          "id": "clock_launch",
+          "scene": "clock",
+          "description": "Launch clock and interact with the main page",
+          "steps": [
+            {
+              "name": "stop_clock",
+              "type": "stop_app",
+              "bundle": "ohos.samples.etsclock",
+              "sleep": 1
+            },
+            {
+              "name": "start_clock",
+              "type": "start_ability",
+              "bundle": "ohos.samples.etsclock",
+              "ability": "MainAbility",
+              "sleep": 2
+            },
+            {
+              "name": "tap_center",
+              "type": "click",
+              "x": 360,
+              "y": 587,
+              "sleep": 1
+            },
+            {
+              "name": "tap_bottom",
+              "type": "click",
+              "x": 372,
+              "y": 901,
+              "sleep": 1
+            }
+          ]
+        },
+        {
+          "id": "csdi_agent_ui",
+          "scene": "csdi_agent",
+          "description": "Launch the owned local agent app, interact with its button area, and return",
+          "steps": [
+            {
+              "name": "stop_csdi_agent",
+              "type": "stop_app",
+              "bundle": "com.example.csdi_hw",
+              "sleep": 1
+            },
+            {
+              "name": "start_csdi_agent",
+              "type": "start_ability",
+              "bundle": "com.example.csdi_hw",
+              "ability": "EntryAbility",
+              "sleep": 2
+            },
+            {
+              "name": "tap_stop_button_area",
+              "type": "click",
+              "x": 456,
+              "y": 543,
+              "sleep": 1
+            },
+            {
+              "name": "back",
+              "type": "back",
+              "sleep": 1
+            }
+          ]
+        }
+      ]
+    },
+    "agent_tasks_catalog_probe": {
+      "ok": true,
+      "catalog_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_task_catalog.md",
+      "preview_lines": [
+        "# Backend Task Catalog",
+        "",
+        "This document lists the owned canonical OpenHarmony task set exposed by the backend task registry.",
+        "",
+        "| Task ID | Scene | Description | Step Count |",
+        "| --- | --- | --- | ---: |",
+        "| settings_brightness | system_settings | Launch settings and open display and brightness | 4 |",
+        "| note_detail | notes | Launch notes, open one note, and go back | 4 |"
+      ]
+    }
+  },
+  "automated_test_command": "python -m unittest CSDI_HW.backend.test_agent_backend",
+  "automated_test_status": "passed (25 tests)",
+  "summary": {
+    "inference_adapter_layer": "implemented",
+    "application_level_inference_api": "implemented",
+    "prompt_preview_api": "implemented",
+    "routes_catalog_api": "implemented",
+    "routes_catalog_export": "implemented",
+    "routes_spec_export": "implemented",
+    "task_registry_api": "implemented",
+    "task_catalog_export": "implemented",
+    "composite_analysis_api": "implemented",
+    "preview_decision_api": "implemented",
+    "preview_decision_sequence_api": "implemented",
+    "preview_batch_api": "implemented",
+    "scenario_regression_matrix": "implemented",
+    "regression_report_export": "implemented",
+    "regression_report_api": "implemented",
+    "capabilities_api": "implemented",
+    "prompt_builder": "implemented",
+    "task_planner": "implemented",
+    "action_decider": "implemented",
+    "experience_memory": "implemented",
+    "plan_cache": "implemented",
+    "context_optimization": "implemented",
+    "context_optimization_api": "implemented",
+    "run_audit": "implemented",
+    "decision_log": "implemented",
+    "simulated_execution": "implemented",
+    "orchestration": "implemented",
+    "batch_scheduling": "implemented",
+    "metrics_export": "implemented",
+    "http_agent_api": "implemented",
+    "openai_compatible_adapter": "implemented",
+    "sample_model_service": "implemented",
+    "enqueue_to_device_queue": "implemented",
+    "cli_submission_entry": "implemented"
+  }
+}

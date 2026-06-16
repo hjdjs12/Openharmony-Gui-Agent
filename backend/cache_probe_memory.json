@@ -1,0 +1,9 @@
+[
+  {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "trace_id": "cache-probe-trace-1",
+    "summary": "Run for 打开设置并进入显示与亮度 on Settings",
+    "action_sequence": []
+  }
+]

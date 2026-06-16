@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "OpenHarmony local agent for MobiAgent"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "CSDI OpenHarmony GUI agent"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "CSDI Agent"
+    },
+    {
+      "name": "app_name",
+      "value": "CSDI Agent"
+    }
+  ]
+}

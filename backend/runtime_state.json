@@ -1,0 +1,186 @@
+{
+  "devices": [],
+  "actions": {},
+  "reports": [],
+  "agent_runs": {
+    "acbdaaaf-2edc-4695-ac8e-96bede0bc566": {
+      "device_id": "batch-device",
+      "task": "open settings and enter display and brightness",
+      "app_name": "Settings",
+      "current_step_index": 0,
+      "finished": false,
+      "history_size": 0,
+      "context_summary": {}
+    },
+    "5116a58e-6727-4366-b03c-2735f6c31b5c": {
+      "device_id": "batch-device",
+      "task": "open notes and inspect one note",
+      "app_name": "Notes",
+      "current_step_index": 0,
+      "finished": false,
+      "history_size": 0,
+      "context_summary": {}
+    },
+    "63d6e6a2-8c1f-4cdc-a185-31916a78b43d": {
+      "device_id": "api-device",
+      "task": "open settings and enter display and brightness",
+      "app_name": "Settings",
+      "current_step_index": 1,
+      "finished": false,
+      "history_size": 1,
+      "context_summary": {
+        "device_id": "api-device",
+        "task": "open settings and enter display and brightness",
+        "screenshot_path": "",
+        "window_summary": "",
+        "focus_window": "",
+        "line_count_before": 0,
+        "line_count_after": 0,
+        "compression_ratio": 1.0,
+        "screenshot_attached": false,
+        "extras": {
+          "step_index": 0
+        }
+      }
+    }
+  },
+  "agent_audits": {
+    "acbdaaaf-2edc-4695-ac8e-96bede0bc566": {
+      "run_id": "acbdaaaf-2edc-4695-ac8e-96bede0bc566",
+      "started_at": 1781602212.7956307,
+      "duration_seconds": 0.147,
+      "event_count": 2,
+      "events": [
+        {
+          "kind": "run_started",
+          "timestamp": 1781602212.7956417,
+          "payload": {
+            "task": "open settings and enter display and brightness",
+            "app_name": "Settings",
+            "strategy": {
+              "planner_mode": "rule_based",
+              "inference_mode": "rule_based",
+              "enable_memory_reuse": true,
+              "enable_context_compression": true,
+              "max_decision_steps": 12
+            }
+          }
+        },
+        {
+          "kind": "plan_cached",
+          "timestamp": 1781602212.7956433,
+          "payload": {
+            "cached": true
+          }
+        }
+      ]
+    },
+    "5116a58e-6727-4366-b03c-2735f6c31b5c": {
+      "run_id": "5116a58e-6727-4366-b03c-2735f6c31b5c",
+      "started_at": 1781602212.7956655,
+      "duration_seconds": 0.147,
+      "event_count": 2,
+      "events": [
+        {
+          "kind": "run_started",
+          "timestamp": 1781602212.7956693,
+          "payload": {
+            "task": "open notes and inspect one note",
+            "app_name": "Notes",
+            "strategy": {
+              "planner_mode": "rule_based",
+              "inference_mode": "rule_based",
+              "enable_memory_reuse": true,
+              "enable_context_compression": true,
+              "max_decision_steps": 12
+            }
+          }
+        },
+        {
+          "kind": "plan_cached",
+          "timestamp": 1781602212.79567,
+          "payload": {
+            "cached": true
+          }
+        }
+      ]
+    },
+    "63d6e6a2-8c1f-4cdc-a185-31916a78b43d": {
+      "run_id": "63d6e6a2-8c1f-4cdc-a185-31916a78b43d",
+      "started_at": 1781602212.9387276,
+      "duration_seconds": 0.004,
+      "event_count": 3,
+      "events": [
+        {
+          "kind": "run_started",
+          "timestamp": 1781602212.9387379,
+          "payload": {
+            "task": "open settings and enter display and brightness",
+            "app_name": "Settings",
+            "strategy": {
+              "planner_mode": "rule_based",
+              "inference_mode": "rule_based",
+              "enable_memory_reuse": true,
+              "enable_context_compression": true,
+              "max_decision_steps": 12
+            }
+          }
+        },
+        {
+          "kind": "plan_cached",
+          "timestamp": 1781602212.9387403,
+          "payload": {
+            "cached": true
+          }
+        },
+        {
+          "kind": "decision_made",
+          "timestamp": 1781602212.9415581,
+          "payload": {
+            "action_type": "start_ability",
+            "terminal": false,
+            "context": {
+              "device_id": "api-device",
+              "task": "open settings and enter display and brightness",
+              "screenshot_path": "",
+              "window_summary": "",
+              "focus_window": "",
+              "line_count_before": 0,
+              "line_count_after": 0,
+              "compression_ratio": 1.0,
+              "screenshot_attached": false,
+              "extras": {
+                "step_index": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "orchestrations": {
+    "b5c71914-8622-4f11-b34b-bec05c3f2632": {
+      "device_id": "batch-device",
+      "task": "open settings and enter display and brightness",
+      "run_id": "acbdaaaf-2edc-4695-ac8e-96bede0bc566",
+      "queued_actions": []
+    },
+    "9e65ed5f-4187-4bdf-9db7-b582f7d692ce": {
+      "device_id": "batch-device",
+      "task": "open notes and inspect one note",
+      "run_id": "5116a58e-6727-4366-b03c-2735f6c31b5c",
+      "queued_actions": []
+    }
+  },
+  "metrics": {
+    "started_at": 1781602212.0101097,
+    "total_runs_started": 3,
+    "total_runs_finished": 0,
+    "total_decisions": 1,
+    "total_memory_hits": 0,
+    "total_context_bytes_in": 429,
+    "total_context_bytes_out": 451,
+    "uptime_seconds": 0.933,
+    "context_compression_ratio": 1.051
+  }
+}

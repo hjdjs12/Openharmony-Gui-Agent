@@ -1,0 +1,37 @@
+{
+  "run_id": "5f65da91-b19f-42d0-805e-0bebd347c6a0",
+  "app_name": "Settings",
+  "plan": {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "steps": [
+      {
+        "step_id": "launch_settings_0",
+        "description": "Launch Settings",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        }
+      },
+      {
+        "step_id": "open_display_1",
+        "description": "Open display and brightness",
+        "action_hint": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to previous page",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'http_stub'}",
+    "inference_summary": "Stub HTTP model selected Settings from provided task.",
+    "inference_confidence": 0.87
+  }
+}

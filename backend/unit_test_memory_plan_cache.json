@@ -1,0 +1,68 @@
+{
+  "打开备忘录并查看一条笔记": {
+    "task": "打开备忘录并查看一条笔记",
+    "app_name": "Notes",
+    "steps": [
+      {
+        "step_id": "launch_notes_0",
+        "description": "Launch Notes",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "open_note_1",
+        "description": "Open a note detail",
+        "action_hint": "click",
+        "params": {
+          "x": 252,
+          "y": 547
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to list",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Notes from task text.",
+    "inference_confidence": 0.55
+  },
+  "open notes and inspect one note": {
+    "task": "open notes and inspect one note",
+    "app_name": "Notes",
+    "steps": [
+      {
+        "step_id": "launch_notes_0",
+        "description": "Launch Notes",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "open_note_1",
+        "description": "Open a note detail",
+        "action_hint": "click",
+        "params": {
+          "x": 252,
+          "y": 547
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to list",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Notes from task text.",
+    "inference_confidence": 0.55
+  }
+}

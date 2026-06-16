@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "task": "open settings and enter display and brightness",
+  "prompt": {
+    "system_prompt": "You are an OpenHarmony GUI-Agent planner. Infer the target app and the next GUI action sequence from the user task and UI context. Return compact structured JSON.",
+    "user_prompt": "Task: open settings and enter display and brightness\nScreenshot: mock://screen.png\nWindow dump: Focus window: SettingsMainAbility\nExtras: {'probe': 'prompt_preview'}",
+    "metadata": {
+      "task": "open settings and enter display and brightness",
+      "has_screenshot": true,
+      "has_window_dump": true
+    }
+  },
+  "adapter": {
+    "adapter": "rule_based",
+    "model": "builtin_rules",
+    "remote": false
+  }
+}

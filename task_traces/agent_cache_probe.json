@@ -1,0 +1,8 @@
+{
+  "first_run_id": "25de4cf7-6a59-40cc-a359-9b01f184dcbf",
+  "second_run_id": "b55ed6c9-4829-453c-acb0-ae3ae289e024",
+  "first_duration_seconds": 0.00063,
+  "second_duration_seconds": 3.3e-05,
+  "second_plan_reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+  "second_inference_summary": "Rule-based inference selected Settings from task text."
+}

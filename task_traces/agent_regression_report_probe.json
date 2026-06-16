@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "report_path": "C:\\Users\\wlx\\csdi\\CSDI_HW\\backend_regression_report.md",
+  "preview_lines": [
+    "# Backend Regression Report",
+    "",
+    "This report summarizes the owned server-side regression matrix for canonical OpenHarmony GUI tasks.",
+    "",
+    "- Device ID: `matrix-report-probe-device`",
+    "- Task count: `7`",
+    "",
+    "| Task ID | Scene | Predicted App | First Action | Decision Count | Preview Finished |"
+  ]
+}

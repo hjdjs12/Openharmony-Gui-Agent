@@ -1,0 +1,32 @@
+{
+  "batch": {
+    "ok": true,
+    "orchestrations": [
+      {
+        "orchestration_id": "dbc44ea2-dda5-4908-9dbc-ce18303ef5cd",
+        "run_id": "df64aa07-bf98-44db-a986-a81219b5c24e",
+        "task": "打开设置并进入显示与亮度"
+      },
+      {
+        "orchestration_id": "c3d7a1de-4172-43af-9cf8-3a9881cf3deb",
+        "run_id": "45be9e8f-9521-4b0f-88ce-af4bae504580",
+        "task": "打开备忘录并查看一条笔记"
+      },
+      {
+        "orchestration_id": "0ce6c610-d4df-4bfa-ae06-7800b354b29b",
+        "run_id": "7ad70ffe-2353-4045-8aae-405fbf972364",
+        "task": "打开时钟并点击底部区域"
+      }
+    ]
+  },
+  "metrics": {
+    "metrics": {
+      "started_at": 1781537007.1384242,
+      "total_runs_started": 3,
+      "total_runs_finished": 0,
+      "total_decisions": 0,
+      "total_memory_hits": 0,
+      "uptime_seconds": 0.782
+    }
+  }
+}

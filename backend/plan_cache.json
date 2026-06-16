@@ -1,0 +1,227 @@
+{
+  "打开时钟并点击底部区域": {
+    "task": "打开时钟并点击底部区域",
+    "app_name": "Clock",
+    "steps": [
+      {
+        "step_id": "launch_clock_0",
+        "description": "Launch Clock",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "tap_center_1",
+        "description": "Tap clock center",
+        "action_hint": "click",
+        "params": {
+          "x": 360,
+          "y": 587
+        }
+      },
+      {
+        "step_id": "tap_bottom_2",
+        "description": "Tap bottom area",
+        "action_hint": "click",
+        "params": {
+          "x": 372,
+          "y": 901
+        }
+      }
+    ],
+    "reasoning": "Rule-based planner selected Clock template with 3 steps.",
+    "inference_summary": "",
+    "inference_confidence": 0.0
+  },
+  "打开设置并进入显示与亮度": {
+    "task": "打开设置并进入显示与亮度",
+    "app_name": "Settings",
+    "steps": [
+      {
+        "step_id": "launch_settings_0",
+        "description": "Launch Settings",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        }
+      },
+      {
+        "step_id": "open_display_1",
+        "description": "Open display and brightness",
+        "action_hint": "click",
+        "params": {
+          "x": 349,
+          "y": 588
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to previous page",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+    "inference_summary": "Rule-based inference selected Settings from task text.",
+    "inference_confidence": 0.55
+  },
+  "打开备忘录并查看一条笔记": {
+    "task": "打开备忘录并查看一条笔记",
+    "app_name": "Notes",
+    "steps": [
+      {
+        "step_id": "launch_notes_0",
+        "description": "Launch Notes",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "open_note_1",
+        "description": "Open a note detail",
+        "action_hint": "click",
+        "params": {
+          "x": 252,
+          "y": 547
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to list",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Notes template with 3 steps.",
+    "inference_summary": "",
+    "inference_confidence": 0.0
+  },
+  "打开计算器并计算 1+2": {
+    "task": "打开计算器并计算 1+2",
+    "app_name": "Calculator",
+    "steps": [
+      {
+        "step_id": "launch_calc_0",
+        "description": "Launch Calculator",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.distributedcalc",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "tap_one_1",
+        "description": "Tap one",
+        "action_hint": "click",
+        "params": {
+          "x": 79,
+          "y": 919
+        }
+      },
+      {
+        "step_id": "tap_plus_2",
+        "description": "Tap plus",
+        "action_hint": "click",
+        "params": {
+          "x": 498,
+          "y": 1110
+        }
+      },
+      {
+        "step_id": "tap_two_3",
+        "description": "Tap two",
+        "action_hint": "click",
+        "params": {
+          "x": 214,
+          "y": 919
+        }
+      },
+      {
+        "step_id": "tap_equal_4",
+        "description": "Tap equal",
+        "action_hint": "click",
+        "params": {
+          "x": 640,
+          "y": 966
+        }
+      }
+    ],
+    "reasoning": "Rule-based planner selected Calculator template with 5 steps.",
+    "inference_summary": "",
+    "inference_confidence": 0.0
+  },
+  "打开 CSDI agent 并点击 stop": {
+    "task": "打开 CSDI agent 并点击 stop",
+    "app_name": "CSDI Agent",
+    "steps": [
+      {
+        "step_id": "launch_agent_0",
+        "description": "Launch local agent app",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.example.csdi_hw",
+          "ability": "EntryAbility"
+        }
+      },
+      {
+        "step_id": "tap_stop_1",
+        "description": "Tap stop button area",
+        "action_hint": "click",
+        "params": {
+          "x": 456,
+          "y": 543
+        }
+      },
+      {
+        "step_id": "back_2",
+        "description": "Return from app",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected CSDI Agent template with 3 steps.",
+    "inference_summary": "",
+    "inference_confidence": 0.0
+  },
+  "打开时钟": {
+    "task": "打开时钟",
+    "app_name": "Clock",
+    "steps": [
+      {
+        "step_id": "launch_clock_0",
+        "description": "Launch Clock",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "ohos.samples.etsclock",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "tap_center_1",
+        "description": "Tap clock center",
+        "action_hint": "click",
+        "params": {
+          "x": 360,
+          "y": 587
+        }
+      },
+      {
+        "step_id": "tap_bottom_2",
+        "description": "Tap bottom area",
+        "action_hint": "click",
+        "params": {
+          "x": 372,
+          "y": 901
+        }
+      }
+    ],
+    "reasoning": "Rule-based planner selected Clock template with 3 steps.",
+    "inference_summary": "",
+    "inference_confidence": 0.0
+  }
+}

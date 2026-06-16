@@ -1,0 +1,33 @@
+{
+  "task": "打开时钟并点击底部区域",
+  "app_name": "Clock",
+  "queue": [
+    {
+      "step_id": "launch_clock_0",
+      "action_type": "start_ability",
+      "params": {
+        "bundle": "ohos.samples.etsclock",
+        "ability": "MainAbility"
+      },
+      "description": "Launch Clock"
+    },
+    {
+      "step_id": "tap_center_1",
+      "action_type": "click",
+      "params": {
+        "x": 360,
+        "y": 587
+      },
+      "description": "Tap clock center"
+    },
+    {
+      "step_id": "tap_bottom_2",
+      "action_type": "click",
+      "params": {
+        "x": 372,
+        "y": 901
+      },
+      "description": "Tap bottom area"
+    }
+  ]
+}

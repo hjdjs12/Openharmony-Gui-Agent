@@ -1,0 +1,80 @@
+{
+  "model_info": {
+    "payload": {
+      "model": {
+        "adapter": "rule_based",
+        "model": "builtin_rules",
+        "remote": false
+      }
+    },
+    "duration_ms": 193.97
+  },
+  "start_run": {
+    "payload": {
+      "ok": true,
+      "run_id": "348d451c-421e-47ec-9fde-6ecce087a9fb",
+      "plan": {
+        "task": "打开设置并进入显示与亮度",
+        "app_name": "Settings",
+        "steps": [
+          {
+            "step_id": "launch_settings_0",
+            "description": "Launch Settings",
+            "action_hint": "start_ability",
+            "params": {
+              "bundle": "com.ohos.settings",
+              "ability": "com.ohos.settings.MainAbility"
+            }
+          },
+          {
+            "step_id": "open_display_1",
+            "description": "Open display and brightness",
+            "action_hint": "click",
+            "params": {
+              "x": 349,
+              "y": 588
+            }
+          },
+          {
+            "step_id": "return_2",
+            "description": "Return to previous page",
+            "action_hint": "back",
+            "params": {}
+          }
+        ],
+        "reasoning": "Rule-based planner selected Settings template with 3 steps. Inference metadata: {'mode': 'rule_based'}",
+        "inference_summary": "Rule-based inference selected Settings from task text.",
+        "inference_confidence": 0.55
+      }
+    },
+    "duration_ms": 2.185
+  },
+  "decide": {
+    "payload": {
+      "ok": true,
+      "decision": {
+        "action_type": "start_ability",
+        "params": {
+          "bundle": "com.ohos.settings",
+          "ability": "com.ohos.settings.MainAbility"
+        },
+        "reasoning": "Reused first cached action from experience memory trace agent-server-probe-trace.",
+        "terminal": false
+      }
+    },
+    "duration_ms": 19.905
+  },
+  "metrics": {
+    "payload": {
+      "metrics": {
+        "started_at": 1781538028.3906012,
+        "total_runs_started": 1,
+        "total_runs_finished": 0,
+        "total_decisions": 0,
+        "total_memory_hits": 1,
+        "uptime_seconds": 0.726
+      }
+    },
+    "duration_ms": 0.936
+  }
+}

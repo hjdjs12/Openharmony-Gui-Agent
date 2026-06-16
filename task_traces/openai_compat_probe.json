@@ -1,0 +1,36 @@
+{
+  "run_id": "c718d871-f560-4d5d-b379-df37acd81083",
+  "plan": {
+    "task": "打开备忘录并查看一条笔记",
+    "app_name": "Notes",
+    "steps": [
+      {
+        "step_id": "launch_notes_0",
+        "description": "Launch Notes",
+        "action_hint": "start_ability",
+        "params": {
+          "bundle": "com.ohos.note",
+          "ability": "MainAbility"
+        }
+      },
+      {
+        "step_id": "open_note_1",
+        "description": "Open a note detail",
+        "action_hint": "click",
+        "params": {
+          "x": 252,
+          "y": 547
+        }
+      },
+      {
+        "step_id": "return_2",
+        "description": "Return to list",
+        "action_hint": "back",
+        "params": {}
+      }
+    ],
+    "reasoning": "Rule-based planner selected Notes template with 3 steps. Inference metadata: {'mode': 'openai_compatible_stub'}",
+    "inference_summary": "OpenAI-compatible stub selected Notes.",
+    "inference_confidence": 0.91
+  }
+}
